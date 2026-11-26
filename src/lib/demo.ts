@@ -1,63 +1,16 @@
-import 'server-only';
-import { headers } from 'next/headers';
-import { connection } from 'next/server';
-
-/**
- * Demo mode (DEMO_MODE=true), read from the server's environment at request
- * time rather than baked in at build time, so one build serves the demo and a
- * normal install. Awaiting connection() keeps the calling page dynamic.
+/*
+ * The static demo: one store (Kadam Footwear) under /store, its dashboard
+ * under /dashboard, both answered in the browser (lib/backend). The site
+ * may live under a base path, e.g. /<repo> on GitHub Pages.
  */
-export async function isDemo(): Promise<boolean> {
-  await connection();
-  return process.env.DEMO_MODE === 'true';
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+/** A path for a plain <a href> or <img src>; next/link adds the base path itself. */
+export function withBase(path: string): string {
+  return `${BASE_PATH}${path}`;
 }
 
-/*
- * The seeded demo accounts (apps/api/src/db/seed.ts). Their passwords are
- * public in demo mode; pages pass them to the browser only when isDemo().
- */
-export type DemoLogin = {
-  label: string;
-  email: string;
-  password: string;
-  /** Where to land after signing in, if not the dashboard home. */
-  to?: string;
-};
-
-export const DEMO_STAFF: DemoLogin[] = [
-  {
-    label: 'Store owner (Acme)',
-    email: 'owner@acme.test',
-    password: 'Owner@12345',
-  },
-  {
-    label: 'Store owner (Kadam)',
-    email: 'owner@kadam.test',
-    password: 'Owner@12345',
-  },
-  { label: 'Staff (Acme)', email: 'staff@acme.test', password: 'Staff@12345' },
-  {
-    label: 'Platform admin',
-    email: 'admin@platform.test',
-    password: 'Admin@12345',
-    // The admin has no store of its own; the all-stores page is the point.
-    to: '/platform',
-  },
-];
-
-export const DEMO_SHOPPER: DemoLogin = {
-  label: 'Sign in as demo shopper',
-  email: 'shopper@example.test',
-  password: 'Shopper@123',
-};
-
-export const DASHBOARD_HOST = process.env.DASHBOARD_HOST ?? 'app.localhost';
-export const ROOT_DOMAIN = process.env.ROOT_DOMAIN ?? 'localhost';
-
-/** A URL on another of this app's hosts, on the current request's scheme and port. */
-export async function siteUrl(hostname: string, path = '/'): Promise<string> {
-  const h = await headers();
-  const port = (h.get('host') ?? '').split(':')[1];
-  const scheme = h.get('x-forwarded-proto') === 'https' ? 'https' : 'http';
-  return `${scheme}://${hostname}${port ? `:${port}` : ''}${path}`;
+/** A path on the store ("/products") under the storefront's prefix. */
+export function shopPath(path: string): string {
+  return path === '/' ? '/store' : `/store${path}`;
 }

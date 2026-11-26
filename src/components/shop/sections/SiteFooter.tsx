@@ -58,12 +58,12 @@ export function SiteFooter({
             </h2>
             <ul>
               <li>
-                <Link href="/products">All products</Link>
+                <Link href="/store/products">All products</Link>
               </li>
               {cats.map((c) => (
                 <li key={c.id}>
                   <Link
-                    href={`/products?category=${encodeURIComponent(c.slug)}`}
+                    href={`/store/products?category=${encodeURIComponent(c.slug)}`}
                   >
                     {c.name}
                   </Link>
@@ -79,13 +79,13 @@ export function SiteFooter({
           <ul>
             {pages.map((p) => (
               <li key={p.slug}>
-                <Link href={`/pages/${encodeURIComponent(p.slug)}`}>
+                <Link href={`/store/pages/${encodeURIComponent(p.slug)}`}>
                   {p.title}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/account">Your account and orders</Link>
+              <Link href="/store/account">Your account and orders</Link>
             </li>
           </ul>
         </nav>

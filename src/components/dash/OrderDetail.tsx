@@ -145,7 +145,7 @@ export function OrderDetail({ id }: { id: string }) {
   return (
     <>
       <PageHeader
-        back={{ href: '/orders', label: 'Orders' }}
+        back={{ href: '/dashboard/orders', label: 'Orders' }}
         title={`Order #${o.number}`}
         badges={
           <>
@@ -156,18 +156,7 @@ export function OrderDetail({ id }: { id: string }) {
             />
           </>
         }
-      >
-        {(o.paidAt || o.confirmedAt) && (
-          <a
-            className="btn btn-secondary"
-            href={`/api/admin/orders/${o.id}/invoice`}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Invoice
-          </a>
-        )}
-      </PageHeader>
+      />
       {o.needsAttention && (
         <div className="alert alert-error row">
           <span style={{ flex: 1 }}>
@@ -290,13 +279,7 @@ export function OrderDetail({ id }: { id: string }) {
           {physical && canShip && (
             <ShipForm
               busy={action.busy}
-              onShip={(body) =>
-                post(
-                  'ship',
-                  body,
-                  'Marked as shipped. The customer was emailed.'
-                )
-              }
+              onShip={(body) => post('ship', body, 'Marked as shipped.')}
             />
           )}
           {o.status === 'shipped' && (
@@ -394,7 +377,7 @@ export function OrderDetail({ id }: { id: string }) {
                   {o.returns.map((r) => (
                     <tr key={r.id}>
                       <td>
-                        <Link href={`/returns/${r.id}`}>R{r.number}</Link>
+                        <Link href={`/dashboard/returns`}>R{r.number}</Link>
                       </td>
                       <td>{r.type === 'exchange' ? 'Exchange' : 'Refund'}</td>
                       <td>

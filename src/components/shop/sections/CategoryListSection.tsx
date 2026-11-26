@@ -29,7 +29,7 @@ export function CategoryListSection({
         {cats.map((c) => (
           <li key={c.id}>
             <Link
-              href={`/products?category=${encodeURIComponent(c.slug)}`}
+              href={`/store/products?category=${encodeURIComponent(c.slug)}`}
               className={`cat-tile${isSafeImageSrc(c.imageUrl) ? ' has-image' : ''}`}
             >
               {isSafeImageSrc(c.imageUrl) && (

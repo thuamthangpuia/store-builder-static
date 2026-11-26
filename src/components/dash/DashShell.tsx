@@ -15,14 +15,14 @@ import { SessionContext, storeUrl, type Me, type Session } from './session';
 import { ConfirmProvider, PageSkeleton, ToastProvider, trapTab } from './ui';
 
 const NAV = [
-  { href: '/', label: 'Overview' },
-  { href: '/orders', label: 'Orders' },
-  { href: '/returns', label: 'Returns' },
-  { href: '/products', label: 'Products' },
-  { href: '/categories', label: 'Categories' },
-  { href: '/pages', label: 'Pages' },
-  { href: '/site', label: 'Site editor' },
-  { href: '/settings', label: 'Settings' },
+  { href: '/dashboard', label: 'Overview' },
+  { href: '/dashboard/orders', label: 'Orders' },
+  { href: '/dashboard/returns', label: 'Returns' },
+  { href: '/dashboard/products', label: 'Products' },
+  { href: '/dashboard/categories', label: 'Categories' },
+  { href: '/dashboard/pages', label: 'Pages' },
+  { href: '/dashboard/site', label: 'Site editor' },
+  { href: '/dashboard/settings', label: 'Settings' },
 ];
 
 export function DashShell({
@@ -33,7 +33,7 @@ export function DashShell({
   demo: boolean;
 }) {
   const router = useRouter();
-  const pathname = usePathname().replace(/^\/d(?=\/|$)/, '') || '/';
+  const pathname = usePathname().replace(/\/$/, '');
   const [me, setMe] = useState<Me | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -42,7 +42,7 @@ export function DashShell({
       setMe(await api<Me>('/auth/staff/me'));
     } catch (err) {
       if (err instanceof ApiError && err.status === 401)
-        router.replace('/login');
+        router.replace('/dashboard/login');
       else setError(errorText(err));
     }
   }, [router]);
@@ -67,13 +67,13 @@ export function DashShell({
   async function switchStore(storeId: string) {
     await api('/auth/staff/switch-store', { body: { storeId } });
     await reload();
-    router.push('/');
+    router.push('/dashboard');
     router.refresh();
   }
 
   async function logout() {
     await api('/auth/staff/logout', { method: 'POST' }).catch(() => {});
-    router.replace('/login');
+    router.replace('/dashboard/login');
   }
 
   if (error)
@@ -99,7 +99,7 @@ export function DashShell({
     );
 
   const isActive = (href: string) =>
-    href === '/' ? pathname === '/' : pathname.startsWith(href);
+    href === '/dashboard' ? pathname === href : pathname.startsWith(href);
 
   const links = (
     <>
@@ -115,22 +115,9 @@ export function DashShell({
           </Link>
         ))}
       {session.store && (
-        <a
-          href={storeUrl(session.store.hostname)}
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a href={storeUrl()} target="_blank" rel="noreferrer">
           View store ↗
         </a>
-      )}
-      {session.user.isPlatformAdmin && (
-        <Link
-          href="/platform"
-          className={isActive('/platform') ? 'active' : ''}
-          aria-current={isActive('/platform') ? 'page' : undefined}
-        >
-          Platform admin
-        </Link>
       )}
       <div className="nav-foot">
         <div className="nav-email">{session.user.email}</div>

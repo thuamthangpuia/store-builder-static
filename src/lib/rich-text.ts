@@ -53,9 +53,14 @@ export function isSafeHref(value: unknown): value is string {
   return isHttpUrl(value);
 }
 
-/** Image sources: http(s) or a path on the store (e.g. /api/media/...). */
+/**
+ * Image sources: http(s) or a path on the store (e.g. /api/media/...). In
+ * this static demo also a photo the visitor picked, kept as a data: URL.
+ */
 export function isSafeImageSrc(value: unknown): value is string {
   if (typeof value !== 'string') return false;
+  if (/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(value))
+    return true;
   if (value.length === 0 || value.length > MAX_URL_LENGTH) return false;
   if (UNSAFE_URL_CHARS.test(value)) return false;
   return isSitePath(value) || isHttpUrl(value);

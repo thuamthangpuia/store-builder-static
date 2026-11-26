@@ -18,7 +18,11 @@ export function ProductGrid({
   return (
     <div className="products">
       {items.map((p, i) => (
-        <Link key={p.id} href={`/products/${p.slug}`} className="product-card">
+        <Link
+          key={p.id}
+          href={`/store/product/?slug=${p.slug}`}
+          className="product-card"
+        >
           <div className="img">
             {p.image && (
               <img

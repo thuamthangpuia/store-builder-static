@@ -1,3 +1,4 @@
+import Form from 'next/form';
 import Link from 'next/link';
 import { CartBadge } from '@/components/shop/CartBadge';
 import { MenuDrawer, ShopNav } from '@/components/shop/ShopNav';
@@ -39,7 +40,7 @@ export function SiteHeader({
   return (
     <header className="shop-header">
       <div className="wrap">
-        <Link href="/" className="shop-logo">
+        <Link href="/store" className="shop-logo">
           {logo ? <img src={imageAt(logo, 480)} alt="" height={32} /> : null}
           <span>{storeName}</span>
         </Link>
@@ -49,7 +50,7 @@ export function SiteHeader({
           <span className="spacer" />
         )}
         {settings.showSearch && (
-          <form className="shop-search" role="search" action="/products">
+          <Form className="shop-search" role="search" action="/store/products">
             <label htmlFor="shop-search" className="sr-only">
               Search products
             </label>
@@ -61,10 +62,10 @@ export function SiteHeader({
               placeholder="Search products"
               maxLength={100}
             />
-          </form>
+          </Form>
         )}
         <div className="shop-actions">
-          <Link href="/account" className="account-link">
+          <Link href="/store/account" className="account-link">
             Account
           </Link>
           <CartBadge />

@@ -50,7 +50,7 @@ export function CartView() {
     return (
       <div className="panel" style={{ textAlign: 'center', padding: 48 }}>
         <p>Your cart is empty.</p>
-        <Link href="/products" className="btn">
+        <Link href="/store/products" className="btn">
           Browse products
         </Link>
       </div>
@@ -72,7 +72,7 @@ export function CartView() {
             )}
             <div>
               <Link
-                href={`/products/${i.productSlug}`}
+                href={`/store/product/?slug=${i.productSlug}`}
                 style={{ fontWeight: 600, textDecoration: 'none' }}
               >
                 {i.title}
@@ -147,7 +147,7 @@ export function CartView() {
           </tbody>
         </table>
         <Link
-          href="/checkout"
+          href="/store/checkout"
           className="btn btn-block"
           style={{
             marginTop: 14,

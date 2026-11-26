@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from 'react';
 import Link from 'next/link';
+import { shopPath } from '@/lib/demo';
 import { responsiveImage } from '@/lib/images';
 import {
   isSafeHref,
@@ -30,7 +31,7 @@ function withMark(mark: RichTextMark, children: ReactNode, key: number) {
       if (!isSafeHref(href)) return children;
       if (isSitePath(href))
         return (
-          <Link key={key} href={href}>
+          <Link key={key} href={shopPath(href)}>
             {children}
           </Link>
         );

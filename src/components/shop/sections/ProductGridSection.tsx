@@ -27,7 +27,7 @@ export function ProductGridSection({
       {(title || viewAll) && (
         <div className="section-title">
           <h2>{title}</h2>
-          {viewAll && <Link href="/products">View all</Link>}
+          {viewAll && <Link href="/store/products">View all</Link>}
         </div>
       )}
       <ProductGrid items={items} />

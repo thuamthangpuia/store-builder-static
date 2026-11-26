@@ -18,7 +18,7 @@ import {
   type CheckoutResponse,
   type CheckoutResult,
 } from '@/lib/payment';
-import type { Cart, Customer } from '@/lib/types';
+import type { Cart } from '@/lib/types';
 import { notifyCartChanged } from './CartBadge';
 import { PaymentPanel } from './PaymentPanel';
 
@@ -51,8 +51,9 @@ const STATE_OPTIONS = Object.entries(INDIAN_STATES).sort((a, b) =>
   a[1].localeCompare(b[1])
 );
 
-// Demo mode fills in everything but the email, so trying checkout is quick.
+// The demo fills in everything, so trying checkout is quick.
 const DEMO_DETAILS = {
+  email: 'demo.shopper@example.test',
   name: 'Demo Shopper',
   phone: '9876543210',
   line1: '42, 4th Cross, Indiranagar',
@@ -155,17 +156,6 @@ export function CheckoutForm({
     api<Cart>('/store/cart')
       .then(setCart)
       .catch((err) => setError(errorText(err)));
-    // Logged-in shoppers get their details filled in.
-    api<{ customer: Customer }>('/store/auth/me')
-      .then(({ customer }) =>
-        setForm((f) => ({
-          ...f,
-          email: customer.email,
-          name: customer.name ?? f.name,
-          phone: customer.phone ?? f.phone,
-        }))
-      )
-      .catch(() => {});
   }, []);
 
   useEffect(() => {
@@ -250,7 +240,7 @@ export function CheckoutForm({
   if (cart.items.length === 0 && !result) {
     return (
       <p>
-        Your cart is empty. <Link href="/products">Keep shopping</Link>
+        Your cart is empty. <Link href="/store/products">Keep shopping</Link>
       </p>
     );
   }
@@ -259,7 +249,7 @@ export function CheckoutForm({
     const done = () => router.push(orderPath(result));
     return (
       <div style={{ maxWidth: 460 }}>
-        <PaymentPanel result={result} onPaid={done} onDismiss={done} />
+        <PaymentPanel result={result} onPaid={done} />
       </div>
     );
   }
@@ -288,7 +278,7 @@ export function CheckoutForm({
             {errorFor('email')}
             {demo && (
               <small id="co-email-hint">
-                Use your real email — your receipt is sent there.
+                Any address works: this static demo sends no email.
               </small>
             )}
           </label>
@@ -519,10 +509,6 @@ export function CheckoutForm({
               ? 'Place order (pay on delivery)'
               : 'Continue to payment'}
         </button>
-        <p className="muted small" style={{ marginBottom: 0 }}>
-          Already have an account? <Link href="/account">Log in</Link> to see
-          this order later.
-        </p>
       </div>
     </form>
   );

@@ -265,7 +265,7 @@ export function ProductEditor({ id }: { id?: string }) {
         setForm(fromApi(p));
       } else {
         const p = await api<ApiProduct>('/admin/products', { body: payload() });
-        router.replace(`/products/${p.id}`);
+        router.replace(`/dashboard/products/edit/?id=${p.id}`);
       }
     }, 'Saved.');
   }
@@ -283,7 +283,7 @@ export function ProductEditor({ id }: { id?: string }) {
       return;
     await save.run(async () => {
       await api(`/admin/products/${id}`, { method: 'DELETE' });
-      router.push('/products');
+      router.push('/dashboard/products');
     });
   }
 
@@ -348,14 +348,14 @@ export function ProductEditor({ id }: { id?: string }) {
   return (
     <form onSubmit={submit}>
       <PageHeader
-        back={{ href: '/products', label: 'Products' }}
+        back={{ href: '/dashboard/products', label: 'Products' }}
         title={id ? form.title || 'Untitled' : 'New product'}
         badges={id && <StatusBadge status={form.status} />}
       >
         {id && form.status === 'active' && store && (
           <a
             className="btn btn-secondary"
-            href={storeUrl(store.hostname, `/products/${form.slug}`)}
+            href={storeUrl(`/product/?slug=${form.slug}`)}
             target="_blank"
             rel="noreferrer"
           >

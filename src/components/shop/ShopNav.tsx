@@ -2,17 +2,17 @@
 
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { useId, useRef } from 'react';
+import { Suspense, useId, useRef } from 'react';
 import type { SectionLink } from '@/lib/sections';
 import { SafeLink } from './sections/SafeLink';
 
 /**
  * Is `href` the page shown? Same path and the same category filter, so
  * "All" (/products) and "/products?category=x" are told apart. The path is
- * the one in the address bar (the proxy's /s/<host> rewrite stripped).
+ * the one in the address bar, without the /store prefix.
  */
 function useIsCurrent() {
-  const pathname = usePathname().replace(/^\/s\/[^/]+/, '') || '/';
+  const pathname = usePathname().replace(/^\/store|\/$/g, '') || '/';
   const category = useSearchParams().get('category') ?? '';
   return (href: string) => {
     if (!href.startsWith('/') || href.startsWith('//')) return false;
@@ -24,13 +24,28 @@ function useIsCurrent() {
   };
 }
 
-function NavLinks({ links }: { links: SectionLink[] }) {
+function CurrentLinks({ links }: { links: SectionLink[] }) {
   const isCurrent = useIsCurrent();
   return links.map((l, i) => (
     <SafeLink key={i} href={l.href} current={isCurrent(l.href)}>
       {l.label}
     </SafeLink>
   ));
+}
+
+/** The static HTML has the links unmarked; the current one is marked in the browser. */
+function NavLinks({ links }: { links: SectionLink[] }) {
+  return (
+    <Suspense
+      fallback={links.map((l, i) => (
+        <SafeLink key={i} href={l.href}>
+          {l.label}
+        </SafeLink>
+      ))}
+    >
+      <CurrentLinks links={links} />
+    </Suspense>
+  );
 }
 
 /** The inline menu (wider screens; hidden on phones by CSS). */
@@ -51,7 +66,7 @@ export function MenuDrawer({ links }: { links: SectionLink[] }) {
   const id = useId();
   const dialog = useRef<HTMLDialogElement>(null);
   const button = useRef<HTMLButtonElement>(null);
-  const isCurrent = useIsCurrent();
+  const onAccount = usePathname().replace(/\/$/, '') === '/store/account';
 
   return (
     <>
@@ -132,8 +147,8 @@ export function MenuDrawer({ links }: { links: SectionLink[] }) {
           )}
           <div className="drawer-nav drawer-account">
             <Link
-              href="/account"
-              aria-current={isCurrent('/account') ? 'page' : undefined}
+              href="/store/account"
+              aria-current={onAccount ? 'page' : undefined}
             >
               Account
             </Link>

@@ -1,10 +1,11 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
+import { shopPath } from '@/lib/demo';
 import { isSafeHref, isSitePath } from '@/lib/rich-text';
 
 /**
  * A merchant-entered link, re-checked before rendering: store paths use
- * next/link, http(s) opens in a new tab, mailto:/tel: as is. Anything else
+ * next/link (under /store), http(s) opens in a new tab, mailto:/tel: as is. Anything else
  * (e.g. javascript:) renders nothing.
  */
 export function SafeLink({
@@ -23,7 +24,7 @@ export function SafeLink({
   if (isSitePath(href))
     return (
       <Link
-        href={href}
+        href={shopPath(href)}
         className={className}
         aria-current={current ? 'page' : undefined}
       >

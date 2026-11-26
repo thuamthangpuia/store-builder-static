@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext } from 'react';
+import { shopPath, withBase } from '@/lib/demo';
 
 export type StaffStore = {
   id: string;
@@ -20,7 +21,7 @@ export type Me = {
 export type Session = Me & {
   store: StaffStore | null;
   reload: () => Promise<void>;
-  /** Demo mode (DEMO_MODE=true): creating stores is turned off. */
+  /** Always true here: creating stores is turned off in the demo. */
   demo: boolean;
 };
 
@@ -32,9 +33,7 @@ export function useSession(): Session {
   return s;
 }
 
-/** The storefront URL for a store hostname, on the same scheme and port as the dashboard. */
-export function storeUrl(hostname: string, path = '/'): string {
-  if (typeof window === 'undefined') return `http://${hostname}${path}`;
-  const port = window.location.port ? `:${window.location.port}` : '';
-  return `${window.location.protocol}//${hostname}${port}${path}`;
+/** A storefront page's URL, for links that open it in a new tab. */
+export function storeUrl(path = '/'): string {
+  return withBase(shopPath(path));
 }

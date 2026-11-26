@@ -1,0 +1,4678 @@
+{
+ "exportedAt": "2026-11-26T12:51:43.752Z",
+ "user": {
+  "id": "00a1f866-f337-4c9a-a977-2c1622c2ce4b",
+  "name": "Farhan Qureshi",
+  "email": "owner@kadam.test"
+ },
+ "settings": {
+  "id": "9fac48fa-8e93-4795-a3fc-3ba2fd8c7a5b",
+  "name": "Kadam Footwear",
+  "slug": "kadam",
+  "status": "active",
+  "published": true,
+  "publishedAt": "2026-11-26T12:46:28.112Z",
+  "currency": "INR",
+  "legalName": "Kadam Footwear Private Limited",
+  "gstin": "09AAKCK4321M1Z8",
+  "stateCode": "09",
+  "supportEmail": "help@kadam.test",
+  "supportPhone": "+91 562 400 5678",
+  "address": {
+   "city": "Agra",
+   "line1": "Plot 18, Hing Ki Mandi",
+   "pincode": "282003",
+   "stateCode": "09"
+  },
+  "plan": "free",
+  "domains": [],
+  "shippingRates": [
+   {
+    "zone": "same_state",
+    "rate": 6900,
+    "freeAbove": 199900
+   },
+   {
+    "zone": "rest_of_india",
+    "rate": 9900,
+    "freeAbove": 199900
+   }
+  ],
+  "payment": {
+   "provider": "mock",
+   "mode": "test",
+   "keyId": "mock_key",
+   "connectedAt": "2026-11-26T12:46:28.218Z",
+   "webhookUrl": "/webhooks/razorpay/9fac48fa-8e93-4795-a3fc-3ba2fd8c7a5b",
+   "accountId": null,
+   "warnings": []
+  },
+  "cod": {
+   "enabled": true,
+   "fee": 4900,
+   "minOrder": null,
+   "maxOrder": 600000,
+   "states": null,
+   "requireConfirmation": true,
+   "autoCancelHours": 48
+  },
+  "returns": {
+   "refund": {
+    "allowed": true,
+    "days": 7
+   },
+   "exchange": {
+    "allowed": true,
+    "days": 15
+   },
+   "returnShippingFee": 9900,
+   "conditions": "Unworn, with the original box and tags.",
+   "assumeDeliveredAfterDays": 10
+  },
+  "checklist": {
+   "business": true,
+   "payments": true
+  }
+ },
+ "theme": {
+  "template": "classic",
+  "colors": {
+   "text": "#16130f",
+   "muted": "#6d665d",
+   "primary": "#c2410c",
+   "surface": "#f4f2ee",
+   "background": "#ffffff"
+  },
+  "font": "system",
+  "radius": "large",
+  "logoUrl": "",
+  "announcement": "Free shipping across India over ₹1,999 · Easy 15-day size exchange"
+ },
+ "categories": [
+  {
+   "id": "838ea995-9cb8-4ecf-9c47-7c90a7b40712",
+   "parentId": null,
+   "name": "Sneakers",
+   "slug": "sneakers",
+   "position": 0,
+   "imageUrl": "/media/seed-kadam-street-runner-white.sized.webp",
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "productCount": 3
+  },
+  {
+   "id": "6a374ccf-532f-49b6-96da-28c623f21336",
+   "parentId": null,
+   "name": "Formal",
+   "slug": "formal",
+   "position": 1,
+   "imageUrl": "/media/seed-kadam-agra-oxford-brogue.sized.webp",
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "productCount": 3
+  },
+  {
+   "id": "e2424963-9c1e-4ed8-81b5-5dd04dc5792e",
+   "parentId": null,
+   "name": "Sandals & ethnic",
+   "slug": "sandals",
+   "position": 2,
+   "imageUrl": "/media/seed-kadam-kolhapuri-leather-chappal.sized.webp",
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "productCount": 4
+  },
+  {
+   "id": "c50c2889-4e6f-4a09-983a-3fd75c7729cc",
+   "parentId": null,
+   "name": "Kids",
+   "slug": "kids",
+   "position": 3,
+   "imageUrl": "/media/seed-kadam-kids-velcro-sneaker.sized.webp",
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "productCount": 1
+  },
+  {
+   "id": "39b3d3d0-21d5-4e27-811e-f61bf83f3376",
+   "parentId": null,
+   "name": "Accessories",
+   "slug": "accessories",
+   "position": 4,
+   "imageUrl": "/media/seed-kadam-leather-care-kit.sized.webp",
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "productCount": 2
+  }
+ ],
+ "products": [
+  {
+   "id": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+   "categoryId": "838ea995-9cb8-4ecf-9c47-7c90a7b40712",
+   "type": "physical",
+   "title": "Street Runner Sneaker",
+   "slug": "street-runner-sneaker",
+   "description": "Everyday knit sneaker with a cushioned EVA midsole and a rubber outsole that grips wet roads. 280 g a shoe.",
+   "hsnCode": "6404",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": true,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      {
+       "value": "White",
+       "swatch": "#eef0f3"
+      },
+      {
+       "value": "Black",
+       "swatch": "#1f2933"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "544ed64f-2fdb-4345-95a3-0e1ce17db894",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "White / UK 6",
+     "option1": "White",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-WHT-UK6",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 4,
+     "weightGrams": 700,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "3df81f35-a235-4539-b306-1b5996a54133",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "White / UK 7",
+     "option1": "White",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-WHT-UK7",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 9,
+     "weightGrams": 700,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "119dedac-1544-4847-85ef-1c96f7de785d",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "White / UK 8",
+     "option1": "White",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-WHT-UK8",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 11,
+     "weightGrams": 700,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.082Z",
+     "options": [
+      "White",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "27e0c979-b114-4b7c-823b-747fab007319",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "White / UK 9",
+     "option1": "White",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-WHT-UK9",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 10,
+     "weightGrams": 700,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "16f3a017-88d1-469f-babd-51719308a3f9",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "White / UK 10",
+     "option1": "White",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-WHT-UK10",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 5,
+     "weightGrams": 700,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "2189f4a2-4753-491e-b851-310b980eb05f",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "White / UK 11",
+     "option1": "White",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-WHT-UK11",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 2,
+     "weightGrams": 700,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 11"
+     ],
+     "assets": []
+    },
+    {
+     "id": "f923eab3-d86a-488e-b22d-194a187d9e96",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "Black / UK 6",
+     "option1": "Black",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-BLK-UK6",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 3,
+     "weightGrams": 700,
+     "position": 6,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "4f245842-bde8-4b76-a114-96423150c265",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "Black / UK 7",
+     "option1": "Black",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-BLK-UK7",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 6,
+     "weightGrams": 700,
+     "position": 7,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "76dc3cfe-5ff0-45fd-9513-90bc28a98cee",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "Black / UK 8",
+     "option1": "Black",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-BLK-UK8",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 0,
+     "weightGrams": 700,
+     "position": 8,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "efea013e-9aa8-4923-ae53-6904266f3e2f",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "Black / UK 9",
+     "option1": "Black",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-BLK-UK9",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 6,
+     "weightGrams": 700,
+     "position": 9,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.145Z",
+     "options": [
+      "Black",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "feac5ff6-4795-4234-b61a-6f4afa35eefb",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "Black / UK 10",
+     "option1": "Black",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-BLK-UK10",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 4,
+     "weightGrams": 700,
+     "position": 10,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "47de9c26-5b4c-46aa-94d3-23bfe4ac66fe",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "title": "Black / UK 11",
+     "option1": "Black",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-STR-BLK-UK11",
+     "price": 229900,
+     "compareAtPrice": 279900,
+     "stock": 1,
+     "weightGrams": 700,
+     "position": 11,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "aa2d9dcf-878b-4921-9497-438e057491d6",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "url": "/media/seed-kadam-street-runner-white.sized.webp",
+     "alt": "Street Runner Sneaker in White",
+     "optionValue": "White",
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "b6bc0bcb-7057-4e90-9027-7f28cdc128c5",
+     "productId": "84cf3153-6d3c-47e4-887a-c9db7a887a4e",
+     "url": "/media/seed-kadam-street-runner-black.sized.webp",
+     "alt": "Street Runner Sneaker in Black",
+     "optionValue": "Black",
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+   "categoryId": "838ea995-9cb8-4ecf-9c47-7c90a7b40712",
+   "type": "physical",
+   "title": "Canvas Low-Top",
+   "slug": "canvas-low-top",
+   "description": "Washable cotton canvas on a vulcanised rubber sole. Goes with everything.",
+   "hsnCode": "6404",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      {
+       "value": "Navy",
+       "swatch": "#20314f"
+      },
+      {
+       "value": "White",
+       "swatch": "#f4f4f0"
+      },
+      {
+       "value": "Maroon",
+       "swatch": "#6d1f2c"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "c94d4085-4aaa-40d2-9ac7-753d19bcd5f9",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Navy / UK 6",
+     "option1": "Navy",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-NVY-UK6",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 10,
+     "weightGrams": 650,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Navy",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "0d66d77c-e846-4587-81c4-7f9a52d700aa",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Navy / UK 7",
+     "option1": "Navy",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-NVY-UK7",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 13,
+     "weightGrams": 650,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.102Z",
+     "options": [
+      "Navy",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "49735a09-894e-4bde-a333-6e47e1ccdcf0",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Navy / UK 8",
+     "option1": "Navy",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-NVY-UK8",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 16,
+     "weightGrams": 650,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Navy",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "2012e8ef-f931-4a06-a67c-e2beee70cf28",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Navy / UK 9",
+     "option1": "Navy",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-NVY-UK9",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 12,
+     "weightGrams": 650,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Navy",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "88eb94fb-c1bf-4620-a1a2-f186b189baa2",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Navy / UK 10",
+     "option1": "Navy",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-NVY-UK10",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 8,
+     "weightGrams": 650,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Navy",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "d5b09ea6-277d-4ea1-9120-615007f9b46a",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Navy / UK 11",
+     "option1": "Navy",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-NVY-UK11",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 0,
+     "weightGrams": 650,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Navy",
+      "UK 11"
+     ],
+     "assets": []
+    },
+    {
+     "id": "80150fff-2a6a-440f-bdc5-11459105e7eb",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "White / UK 6",
+     "option1": "White",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-WHT-UK6",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 8,
+     "weightGrams": 650,
+     "position": 6,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "c7213854-d435-444a-884a-d2e61e568c13",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "White / UK 7",
+     "option1": "White",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-WHT-UK7",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 10,
+     "weightGrams": 650,
+     "position": 7,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "0f9f64f1-1089-49a9-8ab5-6982c8db26de",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "White / UK 8",
+     "option1": "White",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-WHT-UK8",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 12,
+     "weightGrams": 650,
+     "position": 8,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "491b17a5-6a84-41da-bb0a-42e9d90792f5",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "White / UK 9",
+     "option1": "White",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-WHT-UK9",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 9,
+     "weightGrams": 650,
+     "position": 9,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "f1383430-d907-4438-b2ae-a692795fb76d",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "White / UK 10",
+     "option1": "White",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-WHT-UK10",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 6,
+     "weightGrams": 650,
+     "position": 10,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "5f89a4fe-bf99-4bbe-bbac-c40bf6aadec3",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "White / UK 11",
+     "option1": "White",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-WHT-UK11",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 650,
+     "position": 11,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "White",
+      "UK 11"
+     ],
+     "assets": []
+    },
+    {
+     "id": "f347f93b-fd6e-47f5-a4d4-1da3d22eb98b",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Maroon / UK 6",
+     "option1": "Maroon",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-MRN-UK6",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 1,
+     "weightGrams": 650,
+     "position": 12,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.134Z",
+     "options": [
+      "Maroon",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "37e01c04-ce87-4047-a75f-5b5aa400594f",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Maroon / UK 7",
+     "option1": "Maroon",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-MRN-UK7",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 4,
+     "weightGrams": 650,
+     "position": 13,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Maroon",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "28ac78d9-9163-4edc-a547-78239d4e9a22",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Maroon / UK 8",
+     "option1": "Maroon",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-MRN-UK8",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 650,
+     "position": 14,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Maroon",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "f2a84561-942a-4037-979c-222a2edbb371",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Maroon / UK 9",
+     "option1": "Maroon",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-MRN-UK9",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 0,
+     "weightGrams": 650,
+     "position": 15,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Maroon",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "bc65416c-06b2-42e9-98c7-a09c810a5dd3",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Maroon / UK 10",
+     "option1": "Maroon",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-MRN-UK10",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 0,
+     "weightGrams": 650,
+     "position": 16,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Maroon",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "92973be3-30f2-4ebe-8ad9-8bc05b664be4",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "title": "Maroon / UK 11",
+     "option1": "Maroon",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CNV-MRN-UK11",
+     "price": 129900,
+     "compareAtPrice": null,
+     "stock": 0,
+     "weightGrams": 650,
+     "position": 17,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Maroon",
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "1bd5b0c5-fcfe-481b-b6c1-0ca018ceeadf",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "url": "/media/seed-kadam-canvas-low-top-navy.sized.webp",
+     "alt": "Canvas Low-Top in Navy",
+     "optionValue": "Navy",
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "86f4c158-d0bf-4764-be2e-3bb1eaf31edf",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "url": "/media/seed-kadam-canvas-low-top-white.sized.webp",
+     "alt": "Canvas Low-Top in White",
+     "optionValue": "White",
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "5f8614ed-36af-4a55-910e-518beb0d0e2a",
+     "productId": "a45a404a-dad3-4ff8-8708-d51c9da1698e",
+     "url": "/media/seed-kadam-canvas-low-top-maroon.sized.webp",
+     "alt": "Canvas Low-Top in Maroon",
+     "optionValue": "Maroon",
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "131085a8-70ab-45ec-81bf-5f186841fc32",
+   "categoryId": "838ea995-9cb8-4ecf-9c47-7c90a7b40712",
+   "type": "physical",
+   "title": "Trail Pro Running Shoe",
+   "slug": "trail-pro-running-shoe",
+   "description": "Lugged outsole, rock plate and a breathable mesh upper for hill runs in the Ghats or the Aravallis.",
+   "hsnCode": "6404",
+   "gstRateBps": 1800,
+   "status": "active",
+   "featured": true,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "97283a5a-1b86-4e8a-8ef1-42ad72446935",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-TRL-UK6",
+     "price": 449900,
+     "compareAtPrice": null,
+     "stock": 2,
+     "weightGrams": 800,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "8b4f3bf5-c054-4cac-a16c-2f8d37c786fc",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-TRL-UK7",
+     "price": 449900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 800,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "a35ed245-fbf4-4585-90a1-5e75fddf3654",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "title": "UK 8",
+     "option1": "UK 8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-TRL-UK8",
+     "price": 449900,
+     "compareAtPrice": null,
+     "stock": 6,
+     "weightGrams": 800,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "ac3d76ab-9892-4e0e-89fe-78b0e0b80cd9",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "title": "UK 9",
+     "option1": "UK 9",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-TRL-UK9",
+     "price": 449900,
+     "compareAtPrice": null,
+     "stock": 4,
+     "weightGrams": 800,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "fddcdef6-ae70-4095-8fe9-254a84829cab",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "title": "UK 10",
+     "option1": "UK 10",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-TRL-UK10",
+     "price": 449900,
+     "compareAtPrice": null,
+     "stock": 2,
+     "weightGrams": 800,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.055Z",
+     "options": [
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "47c5d919-fd61-46d0-ba4b-77998e1dc93b",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "title": "UK 11",
+     "option1": "UK 11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-TRL-UK11",
+     "price": 449900,
+     "compareAtPrice": null,
+     "stock": 1,
+     "weightGrams": 800,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "7083bae2-63c2-41e4-8d83-8196ac88b3e2",
+     "productId": "131085a8-70ab-45ec-81bf-5f186841fc32",
+     "url": "/media/seed-kadam-trail-pro-running-shoe.sized.webp",
+     "alt": "Trail Pro Running Shoe",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+   "categoryId": "6a374ccf-532f-49b6-96da-28c623f21336",
+   "type": "physical",
+   "title": "Agra Oxford Brogue",
+   "slug": "agra-oxford-brogue",
+   "description": "Full-grain calf leather, hand-lasted and Goodyear-welted in Agra, so it can be resoled. Leather sole and lining.",
+   "hsnCode": "6403",
+   "gstRateBps": 1800,
+   "status": "active",
+   "featured": true,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "dc3c9af3-f0be-48a0-91ee-347bdaadd4c6",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-OXF-UK6",
+     "price": 399900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 1100,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "0b468974-999c-4ffb-9ecb-a9eb10ee644f",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-OXF-UK7",
+     "price": 399900,
+     "compareAtPrice": null,
+     "stock": 6,
+     "weightGrams": 1100,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "04d62c28-b348-4473-ab8f-afd7fb56da69",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "title": "UK 8",
+     "option1": "UK 8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-OXF-UK8",
+     "price": 399900,
+     "compareAtPrice": null,
+     "stock": 8,
+     "weightGrams": 1100,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "b2ee4187-8604-4ec4-a486-880a43fc3531",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "title": "UK 9",
+     "option1": "UK 9",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-OXF-UK9",
+     "price": 399900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 1100,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.030Z",
+     "options": [
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "d7c9c43f-4d73-4d8a-ac43-0e0fffed8a66",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "title": "UK 10",
+     "option1": "UK 10",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-OXF-UK10",
+     "price": 399900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 1100,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "7824ba0c-59fa-464b-873d-cf5b735186ff",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "title": "UK 11",
+     "option1": "UK 11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-OXF-UK11",
+     "price": 399900,
+     "compareAtPrice": null,
+     "stock": 2,
+     "weightGrams": 1100,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "b9529e13-4eae-4637-b67f-9cce1b375315",
+     "productId": "17934ca8-dfc9-4cd3-83f6-579cd2084708",
+     "url": "/media/seed-kadam-agra-oxford-brogue.sized.webp",
+     "alt": "Agra Oxford Brogue",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+   "categoryId": "6a374ccf-532f-49b6-96da-28c623f21336",
+   "type": "physical",
+   "title": "Classic Penny Loafer",
+   "slug": "classic-penny-loafer",
+   "description": "Slip-on loafer in polished tan leather with a cushioned footbed. Office to wedding.",
+   "hsnCode": "6403",
+   "gstRateBps": 1800,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "1736d93c-7d0a-4987-b066-f1ad56828e9d",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-LOF-UK6",
+     "price": 329900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 950,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "5e9a15f1-1f00-432b-84ce-2a2b97f9d301",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-LOF-UK7",
+     "price": 329900,
+     "compareAtPrice": null,
+     "stock": 7,
+     "weightGrams": 950,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "3c41c9df-cb6d-4614-bbad-6967f8626f51",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "title": "UK 8",
+     "option1": "UK 8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-LOF-UK8",
+     "price": 329900,
+     "compareAtPrice": null,
+     "stock": 7,
+     "weightGrams": 950,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "c96c6dbc-f87e-413f-9efc-ee7d4d7d0c5a",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "title": "UK 9",
+     "option1": "UK 9",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-LOF-UK9",
+     "price": 329900,
+     "compareAtPrice": null,
+     "stock": 4,
+     "weightGrams": 950,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.112Z",
+     "options": [
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "a9bf1298-5e8d-4f67-b780-91e789b2aee8",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "title": "UK 10",
+     "option1": "UK 10",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-LOF-UK10",
+     "price": 329900,
+     "compareAtPrice": null,
+     "stock": 2,
+     "weightGrams": 950,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "b3c33a9d-fa16-48fd-810a-fa5dfb9faad1",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "title": "UK 11",
+     "option1": "UK 11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-LOF-UK11",
+     "price": 329900,
+     "compareAtPrice": null,
+     "stock": 0,
+     "weightGrams": 950,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "191b0373-7f81-4134-a870-92be46d4b49b",
+     "productId": "5807bdff-4ab3-4741-b5a9-518e5abbc9aa",
+     "url": "/media/seed-kadam-classic-penny-loafer.sized.webp",
+     "alt": "Classic Penny Loafer",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+   "categoryId": "6a374ccf-532f-49b6-96da-28c623f21336",
+   "type": "physical",
+   "title": "Chelsea Suede Boot",
+   "slug": "chelsea-suede-boot",
+   "description": "Sand suede with elastic side panels and a stacked heel. Treated to shrug off light rain.",
+   "hsnCode": "6403",
+   "gstRateBps": 1800,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Colour",
+     "values": [
+      {
+       "value": "Sand",
+       "swatch": "#b89a72"
+      },
+      {
+       "value": "Black",
+       "swatch": "#26221f"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "d45bf7c0-8f86-4514-9f41-d282d6a290a4",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Sand / UK 6",
+     "option1": "Sand",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-SND-UK6",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 1,
+     "weightGrams": 1300,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Sand",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "5ddfc9b7-dd97-4454-8242-c11d891dbd92",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Sand / UK 7",
+     "option1": "Sand",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-SND-UK7",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 3,
+     "weightGrams": 1300,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Sand",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "51af5cdb-9953-4bcd-9ae0-8712a134a5e1",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Sand / UK 8",
+     "option1": "Sand",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-SND-UK8",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 4,
+     "weightGrams": 1300,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.123Z",
+     "options": [
+      "Sand",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "2a89bf7e-47f0-4591-a257-9ea31c248a4e",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Sand / UK 9",
+     "option1": "Sand",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-SND-UK9",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 3,
+     "weightGrams": 1300,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Sand",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "3fd2e0a0-0f2c-4f2a-93b0-c19bd68f5623",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Sand / UK 10",
+     "option1": "Sand",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-SND-UK10",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 1,
+     "weightGrams": 1300,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Sand",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "6e8d6ac5-2eb9-4166-860a-0e7684bedbca",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Sand / UK 11",
+     "option1": "Sand",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-SND-UK11",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 1,
+     "weightGrams": 1300,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Sand",
+      "UK 11"
+     ],
+     "assets": []
+    },
+    {
+     "id": "99dc7d33-05ed-4544-ba26-88864ce7cc62",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Black / UK 6",
+     "option1": "Black",
+     "option2": "UK 6",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-BLK-UK6",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 2,
+     "weightGrams": 1300,
+     "position": 6,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "82cd55fe-bb21-4fb1-bf74-93c288b23bae",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Black / UK 7",
+     "option1": "Black",
+     "option2": "UK 7",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-BLK-UK7",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 2,
+     "weightGrams": 1300,
+     "position": 7,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "aef6985c-ce2c-4cfc-9f8a-0ba3e0d3b805",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Black / UK 8",
+     "option1": "Black",
+     "option2": "UK 8",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-BLK-UK8",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 3,
+     "weightGrams": 1300,
+     "position": 8,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "413faa3f-4aa2-47a1-867d-e4f27adb82e3",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Black / UK 9",
+     "option1": "Black",
+     "option2": "UK 9",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-BLK-UK9",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 2,
+     "weightGrams": 1300,
+     "position": 9,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.166Z",
+     "options": [
+      "Black",
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "de4a5d03-05c7-48c9-ac23-cff1294c2689",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Black / UK 10",
+     "option1": "Black",
+     "option2": "UK 10",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-BLK-UK10",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 0,
+     "weightGrams": 1300,
+     "position": 10,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "fc276d3f-1a9a-42bf-b6ec-9023aa99b0ca",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "title": "Black / UK 11",
+     "option1": "Black",
+     "option2": "UK 11",
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CHL-BLK-UK11",
+     "price": 549900,
+     "compareAtPrice": 649900,
+     "stock": 1,
+     "weightGrams": 1300,
+     "position": 11,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "Black",
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "9d615866-ac65-406e-a326-79eedf2df76a",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "url": "/media/seed-kadam-chelsea-suede-boot-sand.sized.webp",
+     "alt": "Chelsea Suede Boot in Sand",
+     "optionValue": "Sand",
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "df65f632-1bec-43c6-afb4-0fd7272dcc81",
+     "productId": "bc0e92e6-36d8-4a58-b391-cb5a71cf3413",
+     "url": "/media/seed-kadam-chelsea-suede-boot-black.sized.webp",
+     "alt": "Chelsea Suede Boot in Black",
+     "optionValue": "Black",
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+   "categoryId": "e2424963-9c1e-4ed8-81b5-5dd04dc5792e",
+   "type": "physical",
+   "title": "Kolhapuri Leather Chappal",
+   "slug": "kolhapuri-leather-chappal",
+   "description": "Hand-stitched by artisans in Kolhapur from vegetable-tanned leather. Softens and darkens with wear.",
+   "hsnCode": "6403",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": true,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "d3b86c24-b839-4c3d-81e6-18167c073a1a",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KLP-UK6",
+     "price": 119900,
+     "compareAtPrice": null,
+     "stock": 12,
+     "weightGrams": 500,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "267ca4a6-596b-44eb-819e-d2d0b9ee5043",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KLP-UK7",
+     "price": 119900,
+     "compareAtPrice": null,
+     "stock": 14,
+     "weightGrams": 500,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.042Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "5cec20b2-3269-49d8-9654-c2f21e8b934e",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "title": "UK 8",
+     "option1": "UK 8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KLP-UK8",
+     "price": 119900,
+     "compareAtPrice": null,
+     "stock": 18,
+     "weightGrams": 500,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "2a6b2dc3-0e6b-405b-8219-d660daaf175f",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "title": "UK 9",
+     "option1": "UK 9",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KLP-UK9",
+     "price": 119900,
+     "compareAtPrice": null,
+     "stock": 13,
+     "weightGrams": 500,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.129Z",
+     "options": [
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "0ca36389-382d-4034-b2e0-f4e38b71f6ec",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "title": "UK 10",
+     "option1": "UK 10",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KLP-UK10",
+     "price": 119900,
+     "compareAtPrice": null,
+     "stock": 9,
+     "weightGrams": 500,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "e65e6ebd-2be0-45fc-9d9e-7965ae4202d4",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "title": "UK 11",
+     "option1": "UK 11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KLP-UK11",
+     "price": 119900,
+     "compareAtPrice": null,
+     "stock": 4,
+     "weightGrams": 500,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "34cb84c9-b066-49ae-ba09-fef0b04a71ae",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "url": "/media/seed-kadam-kolhapuri-leather-chappal.sized.webp",
+     "alt": "Kolhapuri Leather Chappal",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "1e41380e-9416-40d8-b75c-295c77340557",
+     "productId": "c85843e4-967d-4e48-a6f5-a9711e0de1d1",
+     "url": "/media/seed-kadam-kolhapuri-leather-chappal-2.sized.webp",
+     "alt": "Kolhapuri Leather Chappal",
+     "optionValue": null,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "9b677154-40b3-46a9-88bc-f4fab435090e",
+   "categoryId": "e2424963-9c1e-4ed8-81b5-5dd04dc5792e",
+   "type": "physical",
+   "title": "Embroidered Mojari",
+   "slug": "embroidered-mojari",
+   "description": "Rajasthani-style mojari with zari embroidery on velvet, and a padded insole for long ceremonies.",
+   "hsnCode": "6403",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "ef5535cb-0138-4577-a72c-b30f6c9e66ae",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-MOJ-UK6",
+     "price": 179900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 450,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.069Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "9cdd25d0-576c-4093-85ed-7cc9041b0e36",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-MOJ-UK7",
+     "price": 179900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 450,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.153Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "3cc9e031-8184-491d-b904-8470be507d82",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "title": "UK 8",
+     "option1": "UK 8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-MOJ-UK8",
+     "price": 179900,
+     "compareAtPrice": null,
+     "stock": 6,
+     "weightGrams": 450,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "32dbea3d-c52d-46f4-bcc6-2eafcdd828c4",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "title": "UK 9",
+     "option1": "UK 9",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-MOJ-UK9",
+     "price": 179900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 450,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "b719774f-e1cd-4622-881e-1bc8a4def9b7",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "title": "UK 10",
+     "option1": "UK 10",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-MOJ-UK10",
+     "price": 179900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 450,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "44581895-2cf4-4f9e-940c-a395dbe85398",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "title": "UK 11",
+     "option1": "UK 11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-MOJ-UK11",
+     "price": 179900,
+     "compareAtPrice": null,
+     "stock": 2,
+     "weightGrams": 450,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "f7584970-228f-4b09-be19-5f3ac8a32aa8",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "url": "/media/seed-kadam-embroidered-mojari.sized.webp",
+     "alt": "Embroidered Mojari",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "fc86144c-0c71-4816-bde4-f904c87508c9",
+     "productId": "9b677154-40b3-46a9-88bc-f4fab435090e",
+     "url": "/media/seed-kadam-embroidered-mojari-2.sized.webp",
+     "alt": "Embroidered Mojari",
+     "optionValue": null,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+   "categoryId": "e2424963-9c1e-4ed8-81b5-5dd04dc5792e",
+   "type": "physical",
+   "title": "Block Heel Sandal",
+   "slug": "block-heel-sandal",
+   "description": "A 5 cm block heel with an adjustable ankle strap and a cushioned footbed. Women’s UK sizing.",
+   "hsnCode": "6403",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 3"
+      },
+      {
+       "value": "UK 4"
+      },
+      {
+       "value": "UK 5"
+      },
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "fc6c8bf0-19ca-4750-a3f3-04c61c9aafcd",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "title": "UK 3",
+     "option1": "UK 3",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-BLK-UK3",
+     "price": 189900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 600,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 3"
+     ],
+     "assets": []
+    },
+    {
+     "id": "d5ef96b9-6233-42e0-89d9-abcb54b57cac",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "title": "UK 4",
+     "option1": "UK 4",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-BLK-UK4",
+     "price": 189900,
+     "compareAtPrice": null,
+     "stock": 7,
+     "weightGrams": 600,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 4"
+     ],
+     "assets": []
+    },
+    {
+     "id": "f3873fad-a190-4acd-87d5-9b93be59ed36",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "title": "UK 5",
+     "option1": "UK 5",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-BLK-UK5",
+     "price": 189900,
+     "compareAtPrice": null,
+     "stock": 7,
+     "weightGrams": 600,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.067Z",
+     "options": [
+      "UK 5"
+     ],
+     "assets": []
+    },
+    {
+     "id": "02c9c8ba-bcf2-445a-a85b-dc00dc200861",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-BLK-UK6",
+     "price": 189900,
+     "compareAtPrice": null,
+     "stock": 6,
+     "weightGrams": 600,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "91d185c2-21e8-4952-bf79-153e684e7f1b",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-BLK-UK7",
+     "price": 189900,
+     "compareAtPrice": null,
+     "stock": 2,
+     "weightGrams": 600,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "58e1bb68-d8a7-48d8-9024-2aca4d166234",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "url": "/media/seed-kadam-block-heel-sandal.sized.webp",
+     "alt": "Block Heel Sandal",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "3dbae9c4-4f83-4a00-81ab-9881595c080f",
+     "productId": "335c47f8-d6e4-41ec-aca2-ff9f174dff1c",
+     "url": "/media/seed-kadam-block-heel-sandal-2.sized.webp",
+     "alt": "Block Heel Sandal",
+     "optionValue": null,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+   "categoryId": "e2424963-9c1e-4ed8-81b5-5dd04dc5792e",
+   "type": "physical",
+   "title": "Everyday Slide",
+   "slug": "everyday-slide",
+   "description": "Moulded one-piece slide for the house, the beach and the gym shower. Dries in minutes.",
+   "hsnCode": "6402",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6"
+      },
+      {
+       "value": "UK 7"
+      },
+      {
+       "value": "UK 8"
+      },
+      {
+       "value": "UK 9"
+      },
+      {
+       "value": "UK 10"
+      },
+      {
+       "value": "UK 11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "24e550af-c0a3-422f-8198-a307a28c8501",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "title": "UK 6",
+     "option1": "UK 6",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SLD-UK6",
+     "price": 59900,
+     "compareAtPrice": null,
+     "stock": 20,
+     "weightGrams": 350,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 6"
+     ],
+     "assets": []
+    },
+    {
+     "id": "2ee96cdb-83c4-4ac7-994a-45633d231257",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "title": "UK 7",
+     "option1": "UK 7",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SLD-UK7",
+     "price": 59900,
+     "compareAtPrice": null,
+     "stock": 25,
+     "weightGrams": 350,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 7"
+     ],
+     "assets": []
+    },
+    {
+     "id": "7f835a28-42da-45df-83e5-9ac237ee18e1",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "title": "UK 8",
+     "option1": "UK 8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SLD-UK8",
+     "price": 59900,
+     "compareAtPrice": null,
+     "stock": 28,
+     "weightGrams": 350,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.094Z",
+     "options": [
+      "UK 8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "3959ba3c-9737-439a-9e6d-8096a4b96c59",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "title": "UK 9",
+     "option1": "UK 9",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SLD-UK9",
+     "price": 59900,
+     "compareAtPrice": null,
+     "stock": 25,
+     "weightGrams": 350,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 9"
+     ],
+     "assets": []
+    },
+    {
+     "id": "203cdaf3-733d-4ceb-8f6c-20a16659254b",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "title": "UK 10",
+     "option1": "UK 10",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SLD-UK10",
+     "price": 59900,
+     "compareAtPrice": null,
+     "stock": 15,
+     "weightGrams": 350,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 10"
+     ],
+     "assets": []
+    },
+    {
+     "id": "023858e2-2b87-4e30-be8b-a5221ff0d210",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "title": "UK 11",
+     "option1": "UK 11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SLD-UK11",
+     "price": 59900,
+     "compareAtPrice": null,
+     "stock": 10,
+     "weightGrams": 350,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "b63264f7-490f-43e3-a44d-2f3157cc6bbb",
+     "productId": "bd0ef547-a271-45b9-9fc6-0bfe717838d0",
+     "url": "/media/seed-kadam-everyday-slide.sized.webp",
+     "alt": "Everyday Slide",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "1fda9466-e676-4992-9b95-361c4fa06311",
+   "categoryId": "c50c2889-4e6f-4a09-983a-3fd75c7729cc",
+   "type": "physical",
+   "title": "Kids Velcro Sneaker",
+   "slug": "kids-velcro-sneaker",
+   "description": "Two velcro straps so they can put them on themselves. Non-marking sole, fine for school floors.",
+   "hsnCode": "6404",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": true,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 10C"
+      },
+      {
+       "value": "UK 11C"
+      },
+      {
+       "value": "UK 12C"
+      },
+      {
+       "value": "UK 13C"
+      },
+      {
+       "value": "UK 1"
+      },
+      {
+       "value": "UK 2"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "4bbf8ed6-af91-4045-8668-a8cd3e1be6d4",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "title": "UK 10C",
+     "option1": "UK 10C",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KID-UK10C",
+     "price": 99900,
+     "compareAtPrice": null,
+     "stock": 6,
+     "weightGrams": 400,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 10C"
+     ],
+     "assets": []
+    },
+    {
+     "id": "9d0705f5-7416-4ef8-acab-e8631ce8fc32",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "title": "UK 11C",
+     "option1": "UK 11C",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KID-UK11C",
+     "price": 99900,
+     "compareAtPrice": null,
+     "stock": 8,
+     "weightGrams": 400,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 11C"
+     ],
+     "assets": []
+    },
+    {
+     "id": "e835842a-b332-4544-9ebd-c790fa2497de",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "title": "UK 12C",
+     "option1": "UK 12C",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KID-UK12C",
+     "price": 99900,
+     "compareAtPrice": null,
+     "stock": 9,
+     "weightGrams": 400,
+     "position": 2,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.093Z",
+     "options": [
+      "UK 12C"
+     ],
+     "assets": []
+    },
+    {
+     "id": "952dba1c-1dfa-4953-b60d-ff3e228ae1f2",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "title": "UK 13C",
+     "option1": "UK 13C",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KID-UK13C",
+     "price": 99900,
+     "compareAtPrice": null,
+     "stock": 9,
+     "weightGrams": 400,
+     "position": 3,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 13C"
+     ],
+     "assets": []
+    },
+    {
+     "id": "57f43b16-7ce1-4224-9c98-16250d973d55",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "title": "UK 1",
+     "option1": "UK 1",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KID-UK1",
+     "price": 99900,
+     "compareAtPrice": null,
+     "stock": 5,
+     "weightGrams": 400,
+     "position": 4,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 1"
+     ],
+     "assets": []
+    },
+    {
+     "id": "9d83b596-7030-44cd-b771-c9bc47ba0a25",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "title": "UK 2",
+     "option1": "UK 2",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-KID-UK2",
+     "price": 99900,
+     "compareAtPrice": null,
+     "stock": 3,
+     "weightGrams": 400,
+     "position": 5,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:28.328Z",
+     "options": [
+      "UK 2"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "4b9c0587-f907-4ae3-a3a3-8068ff5ced58",
+     "productId": "1fda9466-e676-4992-9b95-361c4fa06311",
+     "url": "/media/seed-kadam-kids-velcro-sneaker.sized.webp",
+     "alt": "Kids Velcro Sneaker",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "34c574fd-c127-49a2-93f7-abeaec4f3cf8",
+   "categoryId": "39b3d3d0-21d5-4e27-811e-f61bf83f3376",
+   "type": "physical",
+   "title": "Bamboo Ankle Socks, Pack of 3",
+   "slug": "bamboo-ankle-socks",
+   "description": "Soft bamboo-cotton socks that keep feet dry in sneakers. Black, grey and navy.",
+   "hsnCode": "6115",
+   "gstRateBps": 500,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": {
+    "refund": {
+     "days": 0,
+     "allowed": false
+    },
+    "exchange": {
+     "days": 0,
+     "allowed": false
+    },
+    "conditions": "Hygiene item: no returns once opened.",
+    "returnShippingFee": 0
+   },
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      {
+       "value": "UK 6-8"
+      },
+      {
+       "value": "UK 9-11"
+      }
+     ]
+    }
+   ],
+   "variants": [
+    {
+     "id": "c7703473-140b-4767-a637-7b72b5560ba5",
+     "productId": "34c574fd-c127-49a2-93f7-abeaec4f3cf8",
+     "title": "UK 6-8",
+     "option1": "UK 6-8",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SCK-S",
+     "price": 39900,
+     "compareAtPrice": null,
+     "stock": 37,
+     "weightGrams": 120,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.135Z",
+     "options": [
+      "UK 6-8"
+     ],
+     "assets": []
+    },
+    {
+     "id": "0230012f-a6a4-46bd-9685-83f2980c94b9",
+     "productId": "34c574fd-c127-49a2-93f7-abeaec4f3cf8",
+     "title": "UK 9-11",
+     "option1": "UK 9-11",
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-SCK-L",
+     "price": 39900,
+     "compareAtPrice": null,
+     "stock": 34,
+     "weightGrams": 130,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.057Z",
+     "options": [
+      "UK 9-11"
+     ],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "38b0eb7b-c825-4459-8228-1f0431e0acf7",
+     "productId": "34c574fd-c127-49a2-93f7-abeaec4f3cf8",
+     "url": "/media/seed-kadam-bamboo-ankle-socks.sized.webp",
+     "alt": "Bamboo Ankle Socks, Pack of 3",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  },
+  {
+   "id": "82d66529-d82c-4673-998d-868dd9859641",
+   "categoryId": "39b3d3d0-21d5-4e27-811e-f61bf83f3376",
+   "type": "physical",
+   "title": "Leather Care Kit",
+   "slug": "leather-care-kit",
+   "description": "Neutral cream polish, a horsehair brush and a microfibre cloth. Keeps leather shoes supple.",
+   "hsnCode": "3405",
+   "gstRateBps": 1800,
+   "status": "active",
+   "featured": false,
+   "codAvailable": true,
+   "returnPolicy": null,
+   "createdAt": "2026-11-26T12:46:28.328Z",
+   "updatedAt": "2026-11-26T12:46:28.328Z",
+   "options": [],
+   "variants": [
+    {
+     "id": "f23bb6a4-ddab-40cb-b230-1d2d083f002c",
+     "productId": "82d66529-d82c-4673-998d-868dd9859641",
+     "title": "Default",
+     "option1": null,
+     "option2": null,
+     "option3": null,
+     "active": true,
+     "sku": "KDM-CARE",
+     "price": 69900,
+     "compareAtPrice": null,
+     "stock": 24,
+     "weightGrams": 300,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z",
+     "updatedAt": "2026-11-26T12:46:32.113Z",
+     "options": [],
+     "assets": []
+    }
+   ],
+   "images": [
+    {
+     "id": "82a4dedf-6496-46ff-96ff-93da5769a12a",
+     "productId": "82d66529-d82c-4673-998d-868dd9859641",
+     "url": "/media/seed-kadam-leather-care-kit.sized.webp",
+     "alt": "Leather Care Kit",
+     "optionValue": null,
+     "position": 0,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    },
+    {
+     "id": "f16a6cc6-3bd8-45e6-98e6-d858f7073b35",
+     "productId": "82d66529-d82c-4673-998d-868dd9859641",
+     "url": "/media/seed-kadam-leather-care-kit-2.sized.webp",
+     "alt": "Leather Care Kit",
+     "optionValue": null,
+     "position": 1,
+     "createdAt": "2026-11-26T12:46:28.328Z"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "about",
+   "title": "About us",
+   "body": "Kadam started in 1978 as a two-bench workshop in Hing Ki Mandi, Agra’s old leather market. The founder’s grandsons still run it, and every formal pair is cut, lasted and stitched there, Goodyear-welted so it can be resoled for years.\n\nOur Kolhapuris and mojaris come from artisan families in Kolhapur and Jaipur, paid per pair at rates they set. The sneakers are made with a partner factory in Agra that we visit every month.\n\nWe sell in UK sizes and exchange any unworn pair free within 15 days: sizes vary from last to last, and we would rather you got it right than kept a pair that pinches.\n\nKadam Footwear is a demo store for Store Builder. The brand, its story and its products are made up, and nothing is really for sale.",
+   "content": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "image",
+      "attrs": {
+       "alt": "A shoemaker’s hands polishing a leather shoe",
+       "src": "/media/seed-kadam-workshop.sized.webp",
+       "width": 1200,
+       "height": 900
+      }
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Kadam started in 1978 as a two-bench workshop in Hing Ki Mandi, Agra’s old leather market. The founder’s grandsons still run it, and every formal pair is cut, lasted and stitched there, Goodyear-welted so it can be resoled for years.",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Our Kolhapuris and mojaris come from artisan families in Kolhapur and Jaipur, paid per pair at rates they set. The sneakers are made with a partner factory in Agra that we visit every month.",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "We sell in UK sizes and exchange any unworn pair free within 15 days: sizes vary from last to last, and we would rather you got it right than kept a pair that pinches.",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Kadam Footwear is a demo store for Store Builder. The brand, its story and its products are made up, and nothing is really for sale.",
+        "type": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "published": true,
+   "updatedAt": "2026-11-26T12:46:28.325Z"
+  },
+  {
+   "slug": "refunds",
+   "title": "Refund policy",
+   "body": "Any pair can be exchanged for another size within 15 days of delivery, free, if it is unworn and in its box. Returns for a refund are accepted within 7 days; the return shipping cost is deducted.\n\nSocks cannot be returned once opened.",
+   "content": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Any pair can be exchanged for another size within 15 days of delivery, free, if it is unworn and in its box. Returns for a refund are accepted within 7 days; the return shipping cost is deducted.",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Socks cannot be returned once opened.",
+        "type": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "published": true,
+   "updatedAt": "2026-11-26T12:46:28.326Z"
+  },
+  {
+   "slug": "shipping",
+   "title": "Shipping policy",
+   "body": "Orders ship within 2 working days. Delivery takes 3-7 working days depending on your PIN code. You will get a tracking number by email.",
+   "content": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Orders ship within 2 working days. Delivery takes 3-7 working days depending on your PIN code. You will get a tracking number by email.",
+        "type": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "published": true,
+   "updatedAt": "2026-11-26T12:46:28.227Z"
+  },
+  {
+   "slug": "terms",
+   "title": "Terms of service",
+   "body": "Placeholder terms for the demo store. Replace with your own before opening.",
+   "content": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "Placeholder terms for the demo store. Replace with your own before opening.",
+        "type": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "published": true,
+   "updatedAt": "2026-11-26T12:46:28.227Z"
+  }
+ ],
+ "layouts": {
+  "home": [
+   {
+    "id": "opmQrt2hkx3Z",
+    "type": "hero",
+    "settings": {
+     "heading": "Made in Agra. Made to walk.",
+     "text": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Leather shoes, sneakers and Kolhapuris from family workshops in Agra and Kolhapur."
+         }
+        ]
+       }
+      ]
+     },
+     "button": {
+      "label": "Shop all shoes",
+      "href": "/products"
+     },
+     "imageUrl": "/media/seed-kadam-hero.sized.webp",
+     "align": "left"
+    }
+   },
+   {
+    "id": "Q3CV2t1-mzpQ",
+    "type": "product_grid",
+    "settings": {
+     "title": "Featured",
+     "source": "featured",
+     "limit": 8
+    }
+   },
+   {
+    "id": "6JVlENkwqaW3",
+    "type": "image_with_text",
+    "settings": {
+     "imageUrl": "/media/seed-kadam-workshop.sized.webp",
+     "imageAlt": "A shoemaker’s hands polishing a leather shoe",
+     "content": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "heading",
+        "attrs": {
+         "level": 2
+        },
+        "content": [
+         {
+          "type": "text",
+          "text": "Three generations at the last"
+         }
+        ]
+       },
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Kadam began in 1978 as a two-bench workshop in Agra’s old leather market. The same family still cuts, lasts and stitches every formal pair there, and our Kolhapuris come from artisan families in Kolhapur."
+         }
+        ]
+       }
+      ]
+     },
+     "button": {
+      "label": "Our story",
+      "href": "/pages/about"
+     },
+     "imagePosition": "left"
+    }
+   },
+   {
+    "id": "1R_a5DORcejb",
+    "type": "category_list",
+    "settings": {
+     "title": "Shop by category",
+     "categoryIds": []
+    }
+   },
+   {
+    "id": "eiP6rvwX_oRp",
+    "type": "rich_text",
+    "settings": {
+     "heading": "Not sure of your size?",
+     "content": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "Our shoes follow UK sizing. Measure your foot from heel to longest toe and pick the size for that length; between sizes, go up one. Wrong size? Exchange it free within 15 days."
+         }
+        ]
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "FzH-ZZyVMP3S",
+    "type": "product_grid",
+    "settings": {
+     "title": "New in",
+     "source": "newest",
+     "limit": 12
+    }
+   },
+   {
+    "id": "a0fp5tmUj-lg",
+    "type": "testimonials",
+    "settings": {
+     "title": "What customers say",
+     "items": [
+      {
+       "quote": "Wore the Oxfords through my brother’s wedding without a single blister. A quick polish and they look new again.",
+       "name": "Arjun S., Lucknow"
+      },
+      {
+       "quote": "Exchanged my Kolhapuris for a size up and the new pair arrived in four days. No questions asked.",
+       "name": "Meera K., Pune"
+      },
+      {
+       "quote": "The kids’ velcro sneakers lasted a whole school term of football. Ordering the next size now.",
+       "name": "Farah N., Hyderabad"
+      }
+     ]
+    }
+   }
+  ],
+  "product": [
+   {
+    "id": "GcH5XBxakjs1",
+    "type": "product_details",
+    "settings": {}
+   }
+  ],
+  "list": [
+   {
+    "id": "03RXm1QLxHc0",
+    "type": "product_listing",
+    "settings": {}
+   }
+  ],
+  "page": [
+   {
+    "id": "91bFXyie6Q5H",
+    "type": "page_content",
+    "settings": {}
+   }
+  ],
+  "header": [
+   {
+    "id": "gCRd7zfn7El5",
+    "type": "header",
+    "settings": {
+     "links": [],
+     "autoCategories": true,
+     "showSearch": false
+    }
+   }
+  ],
+  "footer": [
+   {
+    "id": "f1C0JGyGEcnL",
+    "type": "footer",
+    "settings": {
+     "text": {
+      "type": "doc",
+      "content": [
+       {
+        "type": "paragraph",
+        "content": [
+         {
+          "type": "text",
+          "text": "© Kadam Footwear, Agra"
+         }
+        ]
+       }
+      ]
+     },
+     "columns": [],
+     "showPageLinks": true
+    }
+   }
+  ]
+ },
+ "orders": [
+  {
+   "id": "eb0745e9-72bc-4ce9-9706-2681f3b3b875",
+   "number": 1008,
+   "customerId": "d99d95bd-6347-4a38-80d6-12217104d5f4",
+   "email": "dev.p@example.test",
+   "phone": "9876543210",
+   "customerName": "Dev Patel",
+   "status": "paid",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 399800,
+   "shippingTotal": 0,
+   "taxTotal": 60987,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 60987,
+   "total": 399800,
+   "refundedTotal": 0,
+   "placeOfSupply": "36",
+   "shippingAddress": {
+    "city": "Hyderabad",
+    "name": "Dev Patel",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "500001",
+    "stateCode": "36"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-26T11:46:32.109Z",
+   "shippedAt": null,
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-26T11:46:32.109Z",
+   "updatedAt": "2026-11-26T12:46:32.117Z",
+   "returns": [],
+   "refundable": 399800,
+   "items": [
+    {
+     "id": "e43d69c0-703f-4a9d-8416-8b9326788992",
+     "orderId": "eb0745e9-72bc-4ce9-9706-2681f3b3b875",
+     "variantId": "c96c6dbc-f87e-413f-9efc-ee7d4d7d0c5a",
+     "productType": "physical",
+     "title": "Classic Penny Loafer - UK 9",
+     "sku": "KDM-LOF-UK9",
+     "hsnCode": "6403",
+     "unitPrice": 329900,
+     "quantity": 1,
+     "gstRateBps": 1800,
+     "taxAmount": 50324,
+     "lineTotal": 329900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    },
+    {
+     "id": "0dd13fad-815d-4f6d-bde3-7309c64255eb",
+     "orderId": "eb0745e9-72bc-4ce9-9706-2681f3b3b875",
+     "variantId": "f23bb6a4-ddab-40cb-b230-1d2d083f002c",
+     "productType": "physical",
+     "title": "Leather Care Kit",
+     "sku": "KDM-CARE",
+     "hsnCode": "3405",
+     "unitPrice": 69900,
+     "quantity": 1,
+     "gstRateBps": 1800,
+     "taxAmount": 10663,
+     "lineTotal": 69900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "9f46c9f4-1dbb-49dc-b82d-222d02ebedb7",
+     "orderId": "eb0745e9-72bc-4ce9-9706-2681f3b3b875",
+     "provider": "mock",
+     "providerOrderId": "order_mock_4837cf57ad304a",
+     "providerPaymentId": "pay_mock_bf83f08d96b249",
+     "status": "captured",
+     "amount": 399800,
+     "createdAt": "2026-11-26T12:46:32.109Z",
+     "updatedAt": "2026-11-26T12:46:32.115Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [],
+   "downloads": []
+  },
+  {
+   "id": "326bc6c0-2eef-41b2-a946-8e3a8cb5034d",
+   "number": 1010,
+   "customerId": "c057fc8e-83d6-4e57-a4b2-fd2ab9c1bddb",
+   "email": "irfan@example.test",
+   "phone": "9876543210",
+   "customerName": "Irfan Ansari",
+   "status": "awaiting_confirmation",
+   "paymentMethod": "cod",
+   "codFee": 4900,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 119900,
+   "shippingTotal": 6900,
+   "taxTotal": 5710,
+   "cgst": 2855,
+   "sgst": 2855,
+   "igst": 0,
+   "total": 131700,
+   "refundedTotal": 0,
+   "placeOfSupply": "09",
+   "shippingAddress": {
+    "city": "Lucknow",
+    "name": "Irfan Ansari",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "226001",
+    "stateCode": "09"
+   },
+   "expiresAt": "2026-11-28T12:46:32.128Z",
+   "paidAt": null,
+   "shippedAt": null,
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-26T10:46:32.125Z",
+   "updatedAt": "2026-11-26T12:46:32.130Z",
+   "returns": [],
+   "refundable": 131700,
+   "items": [
+    {
+     "id": "db9bb18f-a025-4ab6-8a85-bd9643f14395",
+     "orderId": "326bc6c0-2eef-41b2-a946-8e3a8cb5034d",
+     "variantId": "2a6b2dc3-0e6b-405b-8219-d660daaf175f",
+     "productType": "physical",
+     "title": "Kolhapuri Leather Chappal - UK 9",
+     "sku": "KDM-KLP-UK9",
+     "hsnCode": "6403",
+     "unitPrice": 119900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 5710,
+     "lineTotal": 119900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [],
+   "refunds": [],
+   "shipments": [],
+   "downloads": []
+  },
+  {
+   "id": "413917af-61e2-46b6-b1a3-5c0f5eca49ac",
+   "number": 1007,
+   "customerId": "145efab9-d979-4393-899f-e80a7b2ba955",
+   "email": "shopper@example.test",
+   "phone": "9876543210",
+   "customerName": "Priya Menon",
+   "status": "paid",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 129900,
+   "shippingTotal": 9900,
+   "taxTotal": 6186,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 6186,
+   "total": 139800,
+   "refundedTotal": 0,
+   "placeOfSupply": "29",
+   "shippingAddress": {
+    "city": "Bengaluru",
+    "name": "Priya Menon",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "560034",
+    "stateCode": "29"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-25T12:46:32.099Z",
+   "shippedAt": null,
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-25T12:46:32.099Z",
+   "updatedAt": "2026-11-26T12:46:32.108Z",
+   "returns": [],
+   "refundable": 139800,
+   "items": [
+    {
+     "id": "dd48920e-ea5b-4c33-9a62-c5a4ebbfd0b3",
+     "orderId": "413917af-61e2-46b6-b1a3-5c0f5eca49ac",
+     "variantId": "0d66d77c-e846-4587-81c4-7f9a52d700aa",
+     "productType": "physical",
+     "title": "Canvas Low-Top - Navy / UK 7",
+     "sku": "KDM-CNV-NVY-UK7",
+     "hsnCode": "6404",
+     "unitPrice": 129900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 6186,
+     "lineTotal": 129900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "f84531e4-be82-4f84-90d9-976677640302",
+     "orderId": "413917af-61e2-46b6-b1a3-5c0f5eca49ac",
+     "provider": "mock",
+     "providerOrderId": "order_mock_c1671bb7b40e49",
+     "providerPaymentId": "pay_mock_a1b08838567f4d",
+     "status": "captured",
+     "amount": 139800,
+     "createdAt": "2026-11-26T12:46:32.099Z",
+     "updatedAt": "2026-11-26T12:46:32.105Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [],
+   "downloads": []
+  },
+  {
+   "id": "eef0727f-0a51-4236-a2b0-2ff65f22a676",
+   "number": 1011,
+   "customerId": "827c3f74-7196-4256-ae04-50bba4dbd010",
+   "email": "pooja.r@example.test",
+   "phone": "9876543210",
+   "customerName": "Pooja Rawat",
+   "status": "confirmed",
+   "paymentMethod": "cod",
+   "codFee": 4900,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 169800,
+   "shippingTotal": 9900,
+   "taxTotal": 8086,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 8086,
+   "total": 184600,
+   "refundedTotal": 0,
+   "placeOfSupply": "05",
+   "shippingAddress": {
+    "city": "Dehradun",
+    "name": "Pooja Rawat",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "248001",
+    "stateCode": "05"
+   },
+   "expiresAt": null,
+   "paidAt": null,
+   "shippedAt": null,
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": "2026-11-25T12:46:32.131Z",
+   "rtoAt": null,
+   "createdAt": "2026-11-25T10:46:32.131Z",
+   "updatedAt": "2026-11-26T12:46:32.140Z",
+   "returns": [],
+   "refundable": 184600,
+   "items": [
+    {
+     "id": "6bb0805a-13b0-419c-9d8b-218a7c400a42",
+     "orderId": "eef0727f-0a51-4236-a2b0-2ff65f22a676",
+     "variantId": "f347f93b-fd6e-47f5-a4d4-1da3d22eb98b",
+     "productType": "physical",
+     "title": "Canvas Low-Top - Maroon / UK 6",
+     "sku": "KDM-CNV-MRN-UK6",
+     "hsnCode": "6404",
+     "unitPrice": 129900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 6186,
+     "lineTotal": 129900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    },
+    {
+     "id": "ace0f31c-2dcc-4785-a0cb-be6dbbab9235",
+     "orderId": "eef0727f-0a51-4236-a2b0-2ff65f22a676",
+     "variantId": "c7703473-140b-4767-a637-7b72b5560ba5",
+     "productType": "physical",
+     "title": "Bamboo Ankle Socks, Pack of 3 - UK 6-8",
+     "sku": "KDM-SCK-S",
+     "hsnCode": "6115",
+     "unitPrice": 39900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 1900,
+     "lineTotal": 39900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 0,
+       "allowed": false
+      },
+      "exchange": {
+       "days": 0,
+       "allowed": false
+      },
+      "conditions": "Hygiene item: no returns once opened.",
+      "returnShippingFee": 0
+     }
+    }
+   ],
+   "payments": [],
+   "refunds": [],
+   "shipments": [],
+   "downloads": []
+  },
+  {
+   "id": "8a4613b1-c814-4d27-b5bc-2467ce4cc670",
+   "number": 1009,
+   "customerId": "f254e76c-715a-4cda-9632-288d4ecc0c2a",
+   "email": "sneha@example.test",
+   "phone": "9876543210",
+   "customerName": "Sneha Bose",
+   "status": "expired",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 549900,
+   "shippingTotal": 0,
+   "taxTotal": 83883,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 83883,
+   "total": 549900,
+   "refundedTotal": 0,
+   "placeOfSupply": "19",
+   "shippingAddress": {
+    "city": "Kolkata",
+    "name": "Sneha Bose",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "700001",
+    "stateCode": "19"
+   },
+   "expiresAt": "2026-11-26T13:01:32.119Z",
+   "paidAt": null,
+   "shippedAt": null,
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-24T07:46:32.117Z",
+   "updatedAt": "2026-11-26T12:46:32.124Z",
+   "returns": [],
+   "refundable": 549900,
+   "items": [
+    {
+     "id": "e93bdb05-d37e-414d-9ad0-960146bb390f",
+     "orderId": "8a4613b1-c814-4d27-b5bc-2467ce4cc670",
+     "variantId": "51af5cdb-9953-4bcd-9ae0-8712a134a5e1",
+     "productType": "physical",
+     "title": "Chelsea Suede Boot - Sand / UK 8",
+     "sku": "KDM-CHL-SND-UK8",
+     "hsnCode": "6403",
+     "unitPrice": 549900,
+     "quantity": 1,
+     "gstRateBps": 1800,
+     "taxAmount": 83883,
+     "lineTotal": 549900,
+     "stockReserved": false,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "2b250965-6fe0-4b4f-84a6-81c23ac791c3",
+     "orderId": "8a4613b1-c814-4d27-b5bc-2467ce4cc670",
+     "provider": "mock",
+     "providerOrderId": "order_mock_c91a9754185c49",
+     "providerPaymentId": null,
+     "status": "created",
+     "amount": 549900,
+     "createdAt": "2026-11-26T12:46:32.118Z",
+     "updatedAt": "2026-11-26T12:46:32.118Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [],
+   "downloads": []
+  },
+  {
+   "id": "dd4db201-2273-43b6-8a96-ee4f8c1c0fb3",
+   "number": 1012,
+   "customerId": "f3a710d5-77a5-4fd4-8b02-b421a48b10fb",
+   "email": "harpreet@example.test",
+   "phone": "9876543210",
+   "customerName": "Harpreet Gill",
+   "status": "shipped",
+   "paymentMethod": "cod",
+   "codFee": 4900,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 229900,
+   "shippingTotal": 0,
+   "taxTotal": 10948,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 10948,
+   "total": 234800,
+   "refundedTotal": 0,
+   "placeOfSupply": "03",
+   "shippingAddress": {
+    "city": "Amritsar",
+    "name": "Harpreet Gill",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "143001",
+    "stateCode": "03"
+   },
+   "expiresAt": null,
+   "paidAt": null,
+   "shippedAt": "2026-11-24T12:46:32.140Z",
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": "2026-11-23T14:46:32.140Z",
+   "rtoAt": null,
+   "createdAt": "2026-11-23T12:46:32.140Z",
+   "updatedAt": "2026-11-26T12:46:32.148Z",
+   "returns": [],
+   "refundable": 234800,
+   "items": [
+    {
+     "id": "aaf6517a-3834-4421-83b1-a9146450d161",
+     "orderId": "dd4db201-2273-43b6-8a96-ee4f8c1c0fb3",
+     "variantId": "efea013e-9aa8-4923-ae53-6904266f3e2f",
+     "productType": "physical",
+     "title": "Street Runner Sneaker - Black / UK 9",
+     "sku": "KDM-STR-BLK-UK9",
+     "hsnCode": "6404",
+     "unitPrice": 229900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 10948,
+     "lineTotal": 229900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "c491f414-6fdd-49dd-b996-79f27f65e049",
+     "orderId": "dd4db201-2273-43b6-8a96-ee4f8c1c0fb3",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV101277",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-24T12:46:32.140Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "f2434df9-0fa8-4b09-a69d-90dc7f62d325",
+   "number": 1006,
+   "customerId": "13c85977-d07b-4942-9c2a-744df2fe8358",
+   "email": "neelam@example.test",
+   "phone": "9876543210",
+   "customerName": "Neelam Chauhan",
+   "status": "shipped",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 219700,
+   "shippingTotal": 0,
+   "taxTotal": 10462,
+   "cgst": 5231,
+   "sgst": 5231,
+   "igst": 0,
+   "total": 219700,
+   "refundedTotal": 0,
+   "placeOfSupply": "09",
+   "shippingAddress": {
+    "city": "Lucknow",
+    "name": "Neelam Chauhan",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "226001",
+    "stateCode": "09"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-23T11:46:32.089Z",
+   "shippedAt": "2026-11-24T11:46:32.089Z",
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-23T11:46:32.089Z",
+   "updatedAt": "2026-11-26T12:46:32.098Z",
+   "returns": [],
+   "refundable": 219700,
+   "items": [
+    {
+     "id": "01ad08f6-6fa5-4a13-ac7f-df02c3f8ff08",
+     "orderId": "f2434df9-0fa8-4b09-a69d-90dc7f62d325",
+     "variantId": "e835842a-b332-4544-9ebd-c790fa2497de",
+     "productType": "physical",
+     "title": "Kids Velcro Sneaker - UK 12C",
+     "sku": "KDM-KID-UK12C",
+     "hsnCode": "6404",
+     "unitPrice": 99900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 4757,
+     "lineTotal": 99900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    },
+    {
+     "id": "30a3dfb6-d5f4-4cc6-84b2-024859b29128",
+     "orderId": "f2434df9-0fa8-4b09-a69d-90dc7f62d325",
+     "variantId": "7f835a28-42da-45df-83e5-9ac237ee18e1",
+     "productType": "physical",
+     "title": "Everyday Slide - UK 8",
+     "sku": "KDM-SLD-UK8",
+     "hsnCode": "6402",
+     "unitPrice": 59900,
+     "quantity": 2,
+     "gstRateBps": 500,
+     "taxAmount": 5705,
+     "lineTotal": 119800,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "fe763fe9-38b9-4b7e-b733-1e5bc0e4c282",
+     "orderId": "f2434df9-0fa8-4b09-a69d-90dc7f62d325",
+     "provider": "mock",
+     "providerOrderId": "order_mock_0dcc715b9d284e",
+     "providerPaymentId": "pay_mock_b1c89baa5f4849",
+     "status": "captured",
+     "amount": 219700,
+     "createdAt": "2026-11-26T12:46:32.090Z",
+     "updatedAt": "2026-11-26T12:46:32.095Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "34989507-64fa-4303-84b0-62be2f43dab0",
+     "orderId": "f2434df9-0fa8-4b09-a69d-90dc7f62d325",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV100688",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-24T11:46:32.089Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "153ba9bc-8b3f-4345-97ff-61fb43a53366",
+   "number": 1005,
+   "customerId": "be0db07d-7436-4e04-86e3-1235560bf08c",
+   "email": "karthik@example.test",
+   "phone": "9876543210",
+   "customerName": "Karthik Subramanian",
+   "status": "shipped",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 229900,
+   "shippingTotal": 0,
+   "taxTotal": 10948,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 10948,
+   "total": 229900,
+   "refundedTotal": 0,
+   "placeOfSupply": "33",
+   "shippingAddress": {
+    "city": "Chennai",
+    "name": "Karthik Subramanian",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "600001",
+    "stateCode": "33"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-22T11:46:32.077Z",
+   "shippedAt": "2026-11-23T11:46:32.077Z",
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-22T11:46:32.077Z",
+   "updatedAt": "2026-11-26T12:46:32.088Z",
+   "returns": [],
+   "refundable": 229900,
+   "items": [
+    {
+     "id": "c6936e20-1bd0-4127-8919-9c046f3fa73a",
+     "orderId": "153ba9bc-8b3f-4345-97ff-61fb43a53366",
+     "variantId": "119dedac-1544-4847-85ef-1c96f7de785d",
+     "productType": "physical",
+     "title": "Street Runner Sneaker - White / UK 8",
+     "sku": "KDM-STR-WHT-UK8",
+     "hsnCode": "6404",
+     "unitPrice": 229900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 10948,
+     "lineTotal": 229900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "a80aca4d-6cb2-47bc-a114-9f250a1354e5",
+     "orderId": "153ba9bc-8b3f-4345-97ff-61fb43a53366",
+     "provider": "mock",
+     "providerOrderId": "order_mock_32cf34084db64f",
+     "providerPaymentId": "pay_mock_c0ab6a7959984d",
+     "status": "captured",
+     "amount": 229900,
+     "createdAt": "2026-11-26T12:46:32.078Z",
+     "updatedAt": "2026-11-26T12:46:32.084Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "dce3d68e-2eda-4459-8e7d-6d82e8b6c074",
+     "orderId": "153ba9bc-8b3f-4345-97ff-61fb43a53366",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV100588",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-23T11:46:32.077Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "14aaaba6-cb0a-44f9-b3cd-e00b4ef0c9bc",
+   "number": 1013,
+   "customerId": "6d4f0972-f70c-4aac-9bb6-c5d80e236664",
+   "email": "meera.n@example.test",
+   "phone": "9876543210",
+   "customerName": "Meera Nair",
+   "status": "delivered",
+   "paymentMethod": "cod",
+   "codFee": 4900,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 179900,
+   "shippingTotal": 9900,
+   "taxTotal": 8567,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 8567,
+   "total": 194700,
+   "refundedTotal": 0,
+   "placeOfSupply": "32",
+   "shippingAddress": {
+    "city": "Kochi",
+    "name": "Meera Nair",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "682011",
+    "stateCode": "32"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-24T11:46:32.149Z",
+   "shippedAt": "2026-11-21T11:46:32.149Z",
+   "deliveredAt": "2026-11-24T11:46:32.149Z",
+   "cancelledAt": null,
+   "confirmedAt": "2026-11-20T13:46:32.149Z",
+   "rtoAt": null,
+   "createdAt": "2026-11-20T11:46:32.149Z",
+   "updatedAt": "2026-11-26T12:46:32.157Z",
+   "returns": [
+    {
+     "id": "419d2fe5-2b6a-4dcb-a3e2-8653fbd7af5e",
+     "number": 2,
+     "type": "refund",
+     "status": "approved",
+     "refundAmount": null,
+     "createdAt": "2026-11-26T12:46:32.181Z"
+    }
+   ],
+   "refundable": 194700,
+   "items": [
+    {
+     "id": "1e959df7-0867-46e9-9595-1898da9cec8c",
+     "orderId": "14aaaba6-cb0a-44f9-b3cd-e00b4ef0c9bc",
+     "variantId": "9cdd25d0-576c-4093-85ed-7cc9041b0e36",
+     "productType": "physical",
+     "title": "Embroidered Mojari - UK 7",
+     "sku": "KDM-MOJ-UK7",
+     "hsnCode": "6403",
+     "unitPrice": 179900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 8567,
+     "lineTotal": 179900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "2c5d0773-44be-46c3-b6be-b74b92dd75ac",
+     "orderId": "14aaaba6-cb0a-44f9-b3cd-e00b4ef0c9bc",
+     "provider": "cod",
+     "providerOrderId": "cod-14aaaba6-cb0a-44f9-b3cd-e00b4ef0c9bc",
+     "providerPaymentId": "cod-14aaaba6-cb0a-44f9-b3cd-e00b4ef0c9bc",
+     "status": "captured",
+     "amount": 194700,
+     "createdAt": "2026-11-26T12:46:32.149Z",
+     "updatedAt": "2026-11-26T12:46:32.149Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "a0de1ab1-c9a9-4000-9426-f23c35dde91c",
+     "orderId": "14aaaba6-cb0a-44f9-b3cd-e00b4ef0c9bc",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV101377",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-21T11:46:32.149Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "f97d46a0-5a5a-451d-a052-336fb221fa0a",
+   "number": 1014,
+   "customerId": "f19f0431-c506-4e66-80d5-3dbae4b1603b",
+   "email": "vikas@example.test",
+   "phone": "9876543210",
+   "customerName": "Vikas Yadav",
+   "status": "rto",
+   "paymentMethod": "cod",
+   "codFee": 4900,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 549900,
+   "shippingTotal": 0,
+   "taxTotal": 83883,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 83883,
+   "total": 554800,
+   "refundedTotal": 0,
+   "placeOfSupply": "08",
+   "shippingAddress": {
+    "city": "Jaipur",
+    "name": "Vikas Yadav",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "302001",
+    "stateCode": "08"
+   },
+   "expiresAt": null,
+   "paidAt": null,
+   "shippedAt": "2026-11-18T11:46:32.158Z",
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": "2026-11-17T13:46:32.158Z",
+   "rtoAt": "2026-11-23T11:46:32.158Z",
+   "createdAt": "2026-11-17T11:46:32.158Z",
+   "updatedAt": "2026-11-26T12:46:32.167Z",
+   "returns": [],
+   "refundable": 554800,
+   "items": [
+    {
+     "id": "ca214fa0-7994-455d-a30a-1f77f0d71832",
+     "orderId": "f97d46a0-5a5a-451d-a052-336fb221fa0a",
+     "variantId": "413faa3f-4aa2-47a1-867d-e4f27adb82e3",
+     "productType": "physical",
+     "title": "Chelsea Suede Boot - Black / UK 9",
+     "sku": "KDM-CHL-BLK-UK9",
+     "hsnCode": "6403",
+     "unitPrice": 549900,
+     "quantity": 1,
+     "gstRateBps": 1800,
+     "taxAmount": 83883,
+     "lineTotal": 549900,
+     "stockReserved": false,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "45985883-60d0-4627-9271-19ad37695c2f",
+     "orderId": "f97d46a0-5a5a-451d-a052-336fb221fa0a",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV101477",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-18T11:46:32.158Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "6690965c-0cda-4c50-b8e3-b356be21bdb1",
+   "number": 1004,
+   "customerId": "2bb42c1e-ad9d-493f-a4b2-2abede528c00",
+   "email": "fatima@example.test",
+   "phone": "9876543210",
+   "customerName": "Fatima Sheikh",
+   "status": "partially_refunded",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 369800,
+   "shippingTotal": 0,
+   "taxTotal": 17610,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 17610,
+   "total": 369800,
+   "refundedTotal": 123266,
+   "placeOfSupply": "27",
+   "shippingAddress": {
+    "city": "Pune",
+    "name": "Fatima Sheikh",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "411001",
+    "stateCode": "27"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-16T11:46:32.063Z",
+   "shippedAt": null,
+   "deliveredAt": null,
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-16T11:46:32.063Z",
+   "updatedAt": "2026-11-26T12:46:32.076Z",
+   "returns": [],
+   "refundable": 246534,
+   "items": [
+    {
+     "id": "c9745c41-4240-4c2f-b386-d7c8e3c2f04b",
+     "orderId": "6690965c-0cda-4c50-b8e3-b356be21bdb1",
+     "variantId": "f3873fad-a190-4acd-87d5-9b93be59ed36",
+     "productType": "physical",
+     "title": "Block Heel Sandal - UK 5",
+     "sku": "KDM-BLK-UK5",
+     "hsnCode": "6403",
+     "unitPrice": 189900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 9043,
+     "lineTotal": 189900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    },
+    {
+     "id": "b22cca45-876b-47a8-8ebc-71b7fc1e5d03",
+     "orderId": "6690965c-0cda-4c50-b8e3-b356be21bdb1",
+     "variantId": "ef5535cb-0138-4577-a72c-b30f6c9e66ae",
+     "productType": "physical",
+     "title": "Embroidered Mojari - UK 6",
+     "sku": "KDM-MOJ-UK6",
+     "hsnCode": "6403",
+     "unitPrice": 179900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 8567,
+     "lineTotal": 179900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "ecc9f658-c07d-4dd1-9d18-da32224787ad",
+     "orderId": "6690965c-0cda-4c50-b8e3-b356be21bdb1",
+     "provider": "mock",
+     "providerOrderId": "order_mock_9ab9f3d6bbea47",
+     "providerPaymentId": "pay_mock_078c952495a940",
+     "status": "captured",
+     "amount": 369800,
+     "createdAt": "2026-11-26T12:46:32.064Z",
+     "updatedAt": "2026-11-26T12:46:32.072Z"
+    }
+   ],
+   "refunds": [
+    {
+     "id": "2ca3ffa0-4206-4bc8-8ba6-e0efb0a8e3b8",
+     "orderId": "6690965c-0cda-4c50-b8e3-b356be21bdb1",
+     "paymentId": "ecc9f658-c07d-4dd1-9d18-da32224787ad",
+     "method": "gateway",
+     "reference": null,
+     "providerRefundId": "rfnd_mock_05984fb225bf48",
+     "amount": 123266,
+     "status": "processed",
+     "reason": "Item arrived damaged",
+     "createdAt": "2026-11-26T12:46:32.064Z",
+     "updatedAt": "2026-11-26T12:46:32.064Z"
+    }
+   ],
+   "shipments": [],
+   "downloads": []
+  },
+  {
+   "id": "2507599e-2268-4d4a-a9ea-777983bbf2c1",
+   "number": 1003,
+   "customerId": "e4cbf010-54f5-4f73-a7e4-f833f5cea461",
+   "email": "rohan.m@example.test",
+   "phone": "9876543210",
+   "customerName": "Rohan Malhotra",
+   "status": "delivered",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 489800,
+   "shippingTotal": 0,
+   "taxTotal": 70529,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 70529,
+   "total": 489800,
+   "refundedTotal": 0,
+   "placeOfSupply": "07",
+   "shippingAddress": {
+    "city": "New Delhi",
+    "name": "Rohan Malhotra",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "110001",
+    "stateCode": "07"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-13T08:46:32.050Z",
+   "shippedAt": "2026-11-14T08:46:32.050Z",
+   "deliveredAt": "2026-11-17T08:46:32.050Z",
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-13T08:46:32.050Z",
+   "updatedAt": "2026-11-26T12:46:32.062Z",
+   "returns": [
+    {
+     "id": "af049b6d-ef49-4966-b4ec-a6ee634c9bbf",
+     "number": 1,
+     "type": "exchange",
+     "status": "requested",
+     "refundAmount": null,
+     "createdAt": "2026-11-26T12:46:32.168Z"
+    }
+   ],
+   "refundable": 489800,
+   "items": [
+    {
+     "id": "9c0cdc51-128f-4af0-8ab7-1f937b59336e",
+     "orderId": "2507599e-2268-4d4a-a9ea-777983bbf2c1",
+     "variantId": "fddcdef6-ae70-4095-8fe9-254a84829cab",
+     "productType": "physical",
+     "title": "Trail Pro Running Shoe - UK 10",
+     "sku": "KDM-TRL-UK10",
+     "hsnCode": "6404",
+     "unitPrice": 449900,
+     "quantity": 1,
+     "gstRateBps": 1800,
+     "taxAmount": 68629,
+     "lineTotal": 449900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    },
+    {
+     "id": "08768db3-bbb8-4434-baa2-fba2e0de89b6",
+     "orderId": "2507599e-2268-4d4a-a9ea-777983bbf2c1",
+     "variantId": "0230012f-a6a4-46bd-9685-83f2980c94b9",
+     "productType": "physical",
+     "title": "Bamboo Ankle Socks, Pack of 3 - UK 9-11",
+     "sku": "KDM-SCK-L",
+     "hsnCode": "6115",
+     "unitPrice": 39900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 1900,
+     "lineTotal": 39900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 0,
+       "allowed": false
+      },
+      "exchange": {
+       "days": 0,
+       "allowed": false
+      },
+      "conditions": "Hygiene item: no returns once opened.",
+      "returnShippingFee": 0
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "80341ad2-6583-4d90-8cd8-02bbcabac851",
+     "orderId": "2507599e-2268-4d4a-a9ea-777983bbf2c1",
+     "provider": "mock",
+     "providerOrderId": "order_mock_0246390f16244a",
+     "providerPaymentId": "pay_mock_ae8656866e2243",
+     "status": "captured",
+     "amount": 489800,
+     "createdAt": "2026-11-26T12:46:32.050Z",
+     "updatedAt": "2026-11-26T12:46:32.059Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "b2106422-6cb9-4771-9732-6fd829a1ab54",
+     "orderId": "2507599e-2268-4d4a-a9ea-777983bbf2c1",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV100388",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-14T08:46:32.050Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "2b6f52b1-2a3a-4d01-bcd8-6b552873da92",
+   "number": 1002,
+   "customerId": "145efab9-d979-4393-899f-e80a7b2ba955",
+   "email": "shopper@example.test",
+   "phone": "9876543210",
+   "customerName": "Priya Menon",
+   "status": "delivered",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 199700,
+   "shippingTotal": 9900,
+   "taxTotal": 9510,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 9510,
+   "total": 209600,
+   "refundedTotal": 0,
+   "placeOfSupply": "29",
+   "shippingAddress": {
+    "city": "Bengaluru",
+    "name": "Priya Menon",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "560034",
+    "stateCode": "29"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-08T11:46:32.036Z",
+   "shippedAt": "2026-11-09T11:46:32.036Z",
+   "deliveredAt": "2026-11-12T11:46:32.036Z",
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-08T11:46:32.036Z",
+   "updatedAt": "2026-11-26T12:46:32.049Z",
+   "returns": [],
+   "refundable": 209600,
+   "items": [
+    {
+     "id": "3a7c74c4-7de0-447c-8e65-4c239b4e5d14",
+     "orderId": "2b6f52b1-2a3a-4d01-bcd8-6b552873da92",
+     "variantId": "267ca4a6-596b-44eb-819e-d2d0b9ee5043",
+     "productType": "physical",
+     "title": "Kolhapuri Leather Chappal - UK 7",
+     "sku": "KDM-KLP-UK7",
+     "hsnCode": "6403",
+     "unitPrice": 119900,
+     "quantity": 1,
+     "gstRateBps": 500,
+     "taxAmount": 5710,
+     "lineTotal": 119900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    },
+    {
+     "id": "114f320b-e6ed-4a7f-b5d2-575000dc1fd8",
+     "orderId": "2b6f52b1-2a3a-4d01-bcd8-6b552873da92",
+     "variantId": "c7703473-140b-4767-a637-7b72b5560ba5",
+     "productType": "physical",
+     "title": "Bamboo Ankle Socks, Pack of 3 - UK 6-8",
+     "sku": "KDM-SCK-S",
+     "hsnCode": "6115",
+     "unitPrice": 39900,
+     "quantity": 2,
+     "gstRateBps": 500,
+     "taxAmount": 3800,
+     "lineTotal": 79800,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 0,
+       "allowed": false
+      },
+      "exchange": {
+       "days": 0,
+       "allowed": false
+      },
+      "conditions": "Hygiene item: no returns once opened.",
+      "returnShippingFee": 0
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "8a10327b-6065-4c48-9b5c-ab40c11a7da5",
+     "orderId": "2b6f52b1-2a3a-4d01-bcd8-6b552873da92",
+     "provider": "mock",
+     "providerOrderId": "order_mock_6472ff499c9b4d",
+     "providerPaymentId": "pay_mock_30678d5e489647",
+     "status": "captured",
+     "amount": 209600,
+     "createdAt": "2026-11-26T12:46:32.036Z",
+     "updatedAt": "2026-11-26T12:46:32.046Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "c0befbe4-f666-4ec3-b691-00d4404d52e8",
+     "orderId": "2b6f52b1-2a3a-4d01-bcd8-6b552873da92",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV100288",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-09T11:46:32.036Z"
+    }
+   ],
+   "downloads": []
+  },
+  {
+   "id": "1c63bf0d-2477-487b-bf06-6c49096be287",
+   "number": 1001,
+   "customerId": "dd6af4b3-706f-4f0b-9178-211e049ce334",
+   "email": "aman@example.test",
+   "phone": "9876543210",
+   "customerName": "Aman Srivastava",
+   "status": "delivered",
+   "paymentMethod": "prepaid",
+   "codFee": 0,
+   "needsAttention": false,
+   "attentionReason": null,
+   "currency": "INR",
+   "subtotal": 399900,
+   "shippingTotal": 0,
+   "taxTotal": 61002,
+   "cgst": 30501,
+   "sgst": 30501,
+   "igst": 0,
+   "total": 399900,
+   "refundedTotal": 0,
+   "placeOfSupply": "09",
+   "shippingAddress": {
+    "city": "Lucknow",
+    "name": "Aman Srivastava",
+    "line1": "12, 4th Cross Road",
+    "phone": "9876543210",
+    "pincode": "226001",
+    "stateCode": "09"
+   },
+   "expiresAt": null,
+   "paidAt": "2026-11-01T10:46:32.024Z",
+   "shippedAt": "2026-11-02T10:46:32.024Z",
+   "deliveredAt": "2026-11-05T10:46:32.024Z",
+   "cancelledAt": null,
+   "confirmedAt": null,
+   "rtoAt": null,
+   "createdAt": "2026-11-01T10:46:32.024Z",
+   "updatedAt": "2026-11-26T12:46:32.035Z",
+   "returns": [],
+   "refundable": 399900,
+   "items": [
+    {
+     "id": "c3cb9827-1425-4504-8177-6bd5c1e48411",
+     "orderId": "1c63bf0d-2477-487b-bf06-6c49096be287",
+     "variantId": "b2ee4187-8604-4ec4-a486-880a43fc3531",
+     "productType": "physical",
+     "title": "Agra Oxford Brogue - UK 9",
+     "sku": "KDM-OXF-UK9",
+     "hsnCode": "6403",
+     "unitPrice": 399900,
+     "quantity": 1,
+     "gstRateBps": 1800,
+     "taxAmount": 61002,
+     "lineTotal": 399900,
+     "stockReserved": true,
+     "returnPolicy": {
+      "refund": {
+       "days": 7,
+       "allowed": true
+      },
+      "exchange": {
+       "days": 15,
+       "allowed": true
+      },
+      "conditions": "Unworn, with the original box and tags.",
+      "returnShippingFee": 9900
+     }
+    }
+   ],
+   "payments": [
+    {
+     "id": "7d04c369-fc49-4b56-bb1c-42a17681531b",
+     "orderId": "1c63bf0d-2477-487b-bf06-6c49096be287",
+     "provider": "mock",
+     "providerOrderId": "order_mock_8753501d6cc74e",
+     "providerPaymentId": "pay_mock_f7aa0e26235342",
+     "status": "captured",
+     "amount": 399900,
+     "createdAt": "2026-11-26T12:46:32.024Z",
+     "updatedAt": "2026-11-26T12:46:32.032Z"
+    }
+   ],
+   "refunds": [],
+   "shipments": [
+    {
+     "id": "4396a202-312b-4be5-8f0b-4bc01b205956",
+     "orderId": "1c63bf0d-2477-487b-bf06-6c49096be287",
+     "carrier": "Delhivery",
+     "trackingNumber": "DLV100188",
+     "trackingUrl": null,
+     "returnRequestId": null,
+     "shippedAt": "2026-11-02T10:46:32.024Z"
+    }
+   ],
+   "downloads": []
+  }
+ ],
+ "customers": 13
+}

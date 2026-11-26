@@ -1,6 +1,10 @@
+'use client';
+
+import Form from 'next/form';
 import Link from 'next/link';
-import { storeApiOrNull } from '@/lib/api-server';
-import type { ProductList, StoreInfo } from '@/lib/types';
+import { useApi } from '@/components/dash/ui';
+import type { ProductList } from '@/lib/types';
+import { useStore } from './StoreShell';
 import { ProductGrid } from '@/components/shop/ProductGrid';
 import { SortSelect } from '@/components/shop/SortSelect';
 
@@ -15,23 +19,15 @@ export type ListingParams = {
  * The products list (the list template's product_listing section): title,
  * search and sort, category filter, the grid and pagination.
  */
-export async function ProductListing({
-  host,
-  store,
-  params: sp,
-}: {
-  host: string;
-  store: StoreInfo;
-  params: ListingParams;
-}) {
+export function ProductListing({ params: sp }: { params: ListingParams }) {
+  const store = useStore();
   const page = Math.max(1, Number(sp.page) || 1);
   const query = new URLSearchParams({ page: String(page), limit: '24' });
   if (sp.category) query.set('category', sp.category);
   if (sp.q) query.set('q', sp.q);
   if (sp.sort === 'title') query.set('sort', 'title');
 
-  const list = await storeApiOrNull<ProductList>(
-    host,
+  const { data: list, loading } = useApi<ProductList>(
     `/store/products?${query}`
   );
   const pages = list ? Math.ceil(list.total / list.limit) : 0;
@@ -39,7 +35,7 @@ export async function ProductListing({
     const q = new URLSearchParams(query);
     q.set('page', String(p));
     q.delete('limit');
-    return `/products?${q}`;
+    return `/store/products?${q}`;
   };
 
   return (
@@ -48,7 +44,11 @@ export async function ProductListing({
         {list?.category?.name ??
           (sp.q ? `Results for “${sp.q}”` : 'All products')}
       </h1>
-      <form className="row" style={{ marginBottom: 24 }} action="/products">
+      <Form
+        className="row"
+        style={{ marginBottom: 24 }}
+        action="/store/products"
+      >
         {sp.category && (
           <input type="hidden" name="category" value={sp.category} />
         )}
@@ -67,7 +67,7 @@ export async function ProductListing({
         <span className="spacer" />
         <div className="row small cat-links">
           <Link
-            href="/products"
+            href="/store/products"
             style={{ fontWeight: sp.category ? 400 : 700 }}
           >
             All
@@ -75,22 +75,22 @@ export async function ProductListing({
           {store.categories.map((c) => (
             <Link
               key={c.id}
-              href={`/products?category=${c.slug}`}
+              href={`/store/products?category=${c.slug}`}
               style={{ fontWeight: sp.category === c.slug ? 700 : 400 }}
             >
               {c.name}
             </Link>
           ))}
         </div>
-      </form>
+      </Form>
       {list && list.items.length === 0 && sp.q ? (
         <p className="muted">
           Nothing matches “{sp.q}”.{' '}
           <Link
             href={
               sp.category
-                ? `/products?category=${encodeURIComponent(sp.category)}`
-                : '/products'
+                ? `/store/products?category=${encodeURIComponent(sp.category)}`
+                : '/store/products'
             }
           >
             Clear search
@@ -98,6 +98,8 @@ export async function ProductListing({
         </p>
       ) : list ? (
         <ProductGrid items={list.items} eager={4} />
+      ) : loading ? (
+        <p className="muted">Loading…</p>
       ) : (
         <p className="muted">That category doesn&apos;t exist.</p>
       )}

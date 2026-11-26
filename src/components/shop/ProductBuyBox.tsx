@@ -317,7 +317,7 @@ export function ProductBuyBox({
             {message.ok && (
               <>
                 {' '}
-                <Link href="/cart">View cart</Link>
+                <Link href="/store/cart">View cart</Link>
               </>
             )}
           </div>

@@ -31,7 +31,7 @@ export function CartBadge() {
 
   return (
     <Link
-      href="/cart"
+      href="/store/cart"
       aria-label={`Cart, ${count} item${count === 1 ? '' : 's'}`}
     >
       {/* The space keeps the visible text ("Cart 1") inside the label (WCAG 2.5.3). */}

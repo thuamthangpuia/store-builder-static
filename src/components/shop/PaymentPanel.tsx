@@ -5,39 +5,29 @@ import { errorText } from '@/lib/api';
 import { money } from '@/lib/format';
 import {
   forgetPayment,
-  payWithRazorpay,
   simulatePayment,
   type CheckoutResult,
 } from '@/lib/payment';
 
 /**
- * Takes the shopper through payment for a pending order: Razorpay Checkout for
- * real stores, or a "simulate" button for stores on the local mock provider.
+ * Takes the shopper through payment for a pending order. The full app opens
+ * Razorpay Checkout; this demo has only the test provider's "simulate" button.
  */
 export function PaymentPanel({
   result,
   onPaid,
-  onDismiss,
 }: {
   result: CheckoutResult;
   onPaid: () => void;
-  onDismiss?: () => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const isMock = result.payment.provider === 'mock';
 
   async function pay() {
     setBusy(true);
     setError(null);
     try {
-      if (isMock) {
-        await simulatePayment(result);
-      } else if ((await payWithRazorpay(result)) === 'dismissed') {
-        setBusy(false);
-        onDismiss?.();
-        return;
-      }
+      await simulatePayment(result);
       forgetPayment(result.order.id);
       onPaid();
     } catch (err) {
@@ -57,17 +47,10 @@ export function PaymentPanel({
         })}
         .
       </p>
-      {isMock && (
-        <div className="alert alert-info">
-          This store uses the test payment provider. No money moves; the button
-          below marks the order as paid.
-        </div>
-      )}
-      {!isMock && result.payment.testMode && (
-        <div className="alert alert-info">
-          This store is in Razorpay test mode. No real money moves.
-        </div>
-      )}
+      <div className="alert alert-info">
+        This store uses the test payment provider. No money moves; the button
+        below marks the order as paid.
+      </div>
       {error && <div className="alert alert-error">{error}</div>}
       <button
         className="btn btn-block"
@@ -75,17 +58,8 @@ export function PaymentPanel({
         onClick={pay}
         disabled={busy}
       >
-        {busy
-          ? 'Processing…'
-          : isMock
-            ? 'Simulate successful payment'
-            : 'Pay with Razorpay'}
+        {busy ? 'Processing…' : 'Simulate successful payment'}
       </button>
-      {!isMock && (
-        <p className="muted small">
-          UPI, cards, netbanking and wallets via Razorpay.
-        </p>
-      )}
     </div>
   );
 }

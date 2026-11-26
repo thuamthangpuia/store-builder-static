@@ -1,13 +1,6 @@
 node_modules/
-dist/
 .next/
+out/
 package-lock.json
-docs/
-storage/
-# Written by drizzle-kit on every db:generate
-apps/api/drizzle/meta/
-
-# Playwright output
-e2e/test-results/
-e2e/playwright-report/
-e2e/blob-report/
+public/
+src/data/
