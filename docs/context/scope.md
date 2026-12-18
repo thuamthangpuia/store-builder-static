@@ -39,7 +39,7 @@ simulated or replaced by a note pointing to the full demo.
 | Other seeded stores and staff  | Not in the snapshot (only Kadam Footwear).                                                                                             | Simpler data, one origin.                                                                                  |
 | Store switcher                 | Still rendered with one option; switching would call a missing route.                                                                  | Single store.                                                                                              |
 
-The landing page's "Only in the full demo" card and `FullDemoNote`'s text
+The landing page's "Only in the full demo" row and `FullDemoNote`'s text
 (`src/components/demo/FullDemoNote.tsx`) state this to visitors.
 
 ## Files removed from the real app

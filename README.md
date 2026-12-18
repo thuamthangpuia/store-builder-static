@@ -11,7 +11,10 @@ is sent anywhere.
 
 ## What you can do
 
-- **Landing page** with the way into the store and the dashboard.
+- **Landing page** showing both sides of the counter: place an order as the
+  customer, then mark it shipped and delivered as the owner. It is a small
+  illustration of its own; its links lead to the real store and dashboard,
+  which keep their own orders.
 - **Storefront** for Kadam Footwear: home, product list with search, filters
   and sorting, product pages with colours and sizes, content pages (About,
   Shipping…), cart, checkout, and the order confirmation page.
