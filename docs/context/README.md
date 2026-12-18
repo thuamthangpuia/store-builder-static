@@ -27,7 +27,7 @@ browser and can be hosted on GitHub Pages (or any static file host).
 | ------------- | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | Real project  | `D:\projects\node-express-ts-boilerplate\store-builder` | The product: `apps/api` (Express, Postgres) and `apps/web` (Next.js). This repo was made from its `apps/web` at commit `6d721a3`.       |
 | Full demo     | `D:\projects\store-builder-demo`                        | The complete demo with the API and integrations (emails, payments, accounts). Lives in the owner's private GitHub repo.                 |
-| **This repo** | `D:\projects\store-builder-static`                      | The short static demo. Own git repo, no remote yet. The owner will create a public GitHub repo for it (Pages on private repos is paid). |
+| **This repo** | `D:\projects\store-builder-static`                      | The short static demo. Own git repo, pushed to the public github.com/thuamthangpuia/store-builder-static (Pages on private repos is paid). |
 
 The static demo does not import code from the real project at run time. It
 is a copy; keeping it in step is a manual job, described in

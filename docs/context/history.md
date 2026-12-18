@@ -22,9 +22,10 @@ emails, Razorpay, accounts).
 - **Full demo** — `D:\projects\store-builder-demo`, pushed to the owner's
   **private** GitHub repo. Has everything, needs servers.
 - **This static demo** — `D:\projects\store-builder-static`, its own git
-  repo with **no remote**. Never push from here. GitHub Pages on a private
-  repo needs a paid plan, so the owner will later create a **public** repo
-  for this and handle repos and Pages settings themselves.
+  repo, pushed to the owner's **public** GitHub repo
+  (`thuamthangpuia/store-builder-static`) since Dec 18, 2026. Public because
+  GitHub Pages on a private repo needs a paid plan. The owner handles the
+  Pages settings.
 
 ## Decisions
 
